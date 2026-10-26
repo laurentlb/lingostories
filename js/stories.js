@@ -16,6 +16,8 @@ export const allStories = [
         released: false },
     { id: "lost", title: "Lost & Found", pieceCount: 4,
         released: false },
+    { id: "picnic", title: "The Picnic", pieceCount: 10,
+        released: false },
     { id: "lesson1", title: "The Smith Family", pieceCount: 5,
         released: false },
     { id: "lesson2", title: "Ages", pieceCount: 8,

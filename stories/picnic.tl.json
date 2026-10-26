@@ -1,0 +1,1130 @@
+{
+    "items": [
+        "inventory"
+    ],
+    "sentences": {
+        "The Picnic": {
+            "key": "picnic-0001",
+            "en": "The Picnic"
+        },
+        "It is Saturday morning.": {
+            "key": "picnic-0002",
+            "en": "It is Saturday morning."
+        },
+        "Mia is at her grandpa's house.": {
+            "key": "picnic-0003",
+            "en": "Mia is at her grandpa's house."
+        },
+        "Grandpa Leo is seventy years old, but he has a lot of energy.": {
+            "key": "picnic-0004",
+            "en": "Grandpa Leo is seventy years old, but he has a lot of energy."
+        },
+        "He loves cooking, music, and long walks.": {
+            "key": "picnic-0005",
+            "en": "He loves cooking, music, and long walks."
+        },
+        "His dog, Toby, loves long walks too.": {
+            "key": "picnic-0006",
+            "en": "His dog, Toby, loves long walks too."
+        },
+        "And food. Toby loves food very much.": {
+            "key": "picnic-0007",
+            "en": "And food. Toby loves food very much."
+        },
+        "@leo Mia! Today is a perfect day for a picnic!": {
+            "key": "picnic-0008",
+            "en": "Mia! Today is a perfect day for a picnic!"
+        },
+        "@mia A picnic? Where?": {
+            "key": "picnic-0009",
+            "en": "A picnic? Where?"
+        },
+        "@leo On the hill, of course.": {
+            "key": "picnic-0010",
+            "en": "On the hill, of course."
+        },
+        "@leo There is a big old tree at the top. You can see the whole town from there.": {
+            "key": "picnic-0011",
+            "en": "There is a big old tree at the top. You can see the whole town from there."
+        },
+        "Mia smiles. She loves the hill.": {
+            "key": "picnic-0012",
+            "en": "Mia smiles. She loves the hill."
+        },
+        "The radio is on in the kitchen.": {
+            "key": "picnic-0013",
+            "en": "The radio is on in the kitchen."
+        },
+        "@radio Good morning! Here is the weather.": {
+            "key": "picnic-0014",
+            "en": "Good morning! Here is the weather."
+        },
+        "@radio Today it is sunny and warm, with a little wind in the afternoon.": {
+            "key": "picnic-0015",
+            "en": "Today it is sunny and warm, with a little wind in the afternoon."
+        },
+        "Grandpa touches his knee.": {
+            "key": "picnic-0016",
+            "en": "Grandpa touches his knee."
+        },
+        "@leo Hmm. The radio says sunny. But my knee says rain.": {
+            "key": "picnic-0017",
+            "en": "Hmm. The radio says sunny. But my knee says rain."
+        },
+        "@mia Your knee?": {
+            "key": "picnic-0018",
+            "en": "Your knee?"
+        },
+        "@leo My knee is never wrong. When my knee hurts, it rains.": {
+            "key": "picnic-0019",
+            "en": "My knee is never wrong. When my knee hurts, it rains."
+        },
+        "Mia looks out of the window.": {
+            "key": "picnic-0020",
+            "en": "Mia looks out of the window."
+        },
+        "The sky is blue. There is only one small white cloud.": {
+            "key": "picnic-0021",
+            "en": "The sky is blue. There is only one small white cloud."
+        },
+        "Who does Mia believe?": {
+            "key": "picnic-0022",
+            "en": "Who does Mia believe?"
+        },
+        "The radio.": {
+            "key": "picnic-0023",
+            "en": "The radio."
+        },
+        "@mia Grandpa, the sky is blue. The radio is right!": {
+            "key": "picnic-0024",
+            "en": "Grandpa, the sky is blue. The radio is right!"
+        },
+        "@leo We will see...": {
+            "key": "picnic-0025",
+            "en": "We will see..."
+        },
+        "Grandpa's knee.": {
+            "key": "picnic-0026",
+            "en": "Grandpa's knee."
+        },
+        "@mia Okay, I believe your knee.": {
+            "key": "picnic-0027",
+            "en": "Okay, I believe your knee."
+        },
+        "@leo Thank you! Finally, somebody believes my knee.": {
+            "key": "picnic-0028",
+            "en": "Thank you! Finally, somebody believes my knee."
+        },
+        "@leo Now, the most important thing: the sandwiches!": {
+            "key": "picnic-0029",
+            "en": "Now, the most important thing: the sandwiches!"
+        },
+        "Grandpa pushes his glasses up on his head and opens the fridge.": {
+            "key": "picnic-0030",
+            "en": "Grandpa pushes his glasses up on his head and opens the fridge."
+        },
+        "He takes out bread, cheese, and tomatoes.": {
+            "key": "picnic-0031",
+            "en": "He takes out bread, cheese, and tomatoes."
+        },
+        "Then he takes out a jar of honey and an onion.": {
+            "key": "picnic-0032",
+            "en": "Then he takes out a jar of honey and an onion."
+        },
+        "@mia Honey and onion?": {
+            "key": "picnic-0033",
+            "en": "Honey and onion?"
+        },
+        "@leo It is my special sandwich: cheese, honey, and onion. It is delicious, trust me.": {
+            "key": "picnic-0034",
+            "en": "It is my special sandwich: cheese, honey, and onion. It is delicious, trust me."
+        },
+        "What sandwich does Mia want?": {
+            "key": "picnic-0035",
+            "en": "What sandwich does Mia want?"
+        },
+        "A cheese and tomato sandwich.": {
+            "key": "picnic-0036",
+            "en": "A cheese and tomato sandwich."
+        },
+        "@mia Can I have cheese and tomato, please?": {
+            "key": "picnic-0037",
+            "en": "Can I have cheese and tomato, please?"
+        },
+        "@leo Of course. Simple and good. I make a special one for me.": {
+            "key": "picnic-0038",
+            "en": "Of course. Simple and good. I make a special one for me."
+        },
+        "Grandpa's special sandwich.": {
+            "key": "picnic-0039",
+            "en": "Grandpa's special sandwich."
+        },
+        "@mia Okay... I want to try the special sandwich!": {
+            "key": "picnic-0040",
+            "en": "Okay... I want to try the special sandwich!"
+        },
+        "@leo Wonderful! You are a brave girl.": {
+            "key": "picnic-0041",
+            "en": "Wonderful! You are a brave girl."
+        },
+        "Grandpa makes four sandwiches and puts them in a box.": {
+            "key": "picnic-0042",
+            "en": "Grandpa makes four sandwiches and puts them in a box."
+        },
+        "He puts the box on the kitchen table.": {
+            "key": "picnic-0043",
+            "en": "He puts the box on the kitchen table."
+        },
+        "Toby sits next to the table and looks at the box. He doesn't move.": {
+            "key": "picnic-0044",
+            "en": "Toby sits next to the table and looks at the box. He doesn't move."
+        },
+        "@leo No, Toby. The sandwiches are not for you.": {
+            "key": "picnic-0045",
+            "en": "No, Toby. The sandwiches are not for you."
+        },
+        "Grandpa gives Mia a small backpack.": {
+            "key": "picnic-0046",
+            "en": "Grandpa gives Mia a small backpack."
+        },
+        "@leo I carry the blanket, the juice, and the food.": {
+            "key": "picnic-0047",
+            "en": "I carry the blanket, the juice, and the food."
+        },
+        "@leo Your backpack is small, so you can take three things.": {
+            "key": "picnic-0048",
+            "en": "Your backpack is small, so you can take three things."
+        },
+        "On the sofa, there is an umbrella, a warm jacket, a sun hat, a kite, and a ball.": {
+            "key": "picnic-0049",
+            "en": "On the sofa, there is an umbrella, a warm jacket, a sun hat, a kite, and a ball."
+        },
+        "What does Mia put in her backpack first?": {
+            "key": "picnic-0050",
+            "en": "What does Mia put in her backpack first?"
+        },
+        "What else does Mia take?": {
+            "key": "picnic-0051",
+            "en": "What else does Mia take?"
+        },
+        "The umbrella.": {
+            "key": "picnic-0052",
+            "en": "The umbrella."
+        },
+        "Mia puts the umbrella in her backpack.": {
+            "key": "picnic-0053",
+            "en": "Mia puts the umbrella in her backpack."
+        },
+        "@leo Good idea. My knee says thank you.": {
+            "key": "picnic-0054",
+            "en": "Good idea. My knee says thank you."
+        },
+        "The warm jacket.": {
+            "key": "picnic-0055",
+            "en": "The warm jacket."
+        },
+        "Mia puts the warm jacket in her backpack.": {
+            "key": "picnic-0056",
+            "en": "Mia puts the warm jacket in her backpack."
+        },
+        "@mia It can be cold on the hill.": {
+            "key": "picnic-0057",
+            "en": "It can be cold on the hill."
+        },
+        "The sun hat.": {
+            "key": "picnic-0058",
+            "en": "The sun hat."
+        },
+        "Mia puts the sun hat in her backpack.": {
+            "key": "picnic-0059",
+            "en": "Mia puts the sun hat in her backpack."
+        },
+        "@leo Yes, the sun is strong on the hill.": {
+            "key": "picnic-0060",
+            "en": "Yes, the sun is strong on the hill."
+        },
+        "The kite.": {
+            "key": "picnic-0061",
+            "en": "The kite."
+        },
+        "Mia puts the kite in her backpack.": {
+            "key": "picnic-0062",
+            "en": "Mia puts the kite in her backpack."
+        },
+        "@leo Ah, my old kite! It is red and yellow. It flies very well when there is wind.": {
+            "key": "picnic-0063",
+            "en": "Ah, my old kite! It is red and yellow. It flies very well when there is wind."
+        },
+        "The ball.": {
+            "key": "picnic-0064",
+            "en": "The ball."
+        },
+        "Mia puts the ball in her backpack.": {
+            "key": "picnic-0065",
+            "en": "Mia puts the ball in her backpack."
+        },
+        "Toby sees the ball and jumps with joy.": {
+            "key": "picnic-0066",
+            "en": "Toby sees the ball and jumps with joy."
+        },
+        "The backpack is full.": {
+            "key": "picnic-0067",
+            "en": "The backpack is full."
+        },
+        "@leo Are we ready? Let's go!": {
+            "key": "picnic-0068",
+            "en": "Are we ready? Let's go!"
+        },
+        "Check the kitchen one more time.": {
+            "key": "picnic-0069",
+            "en": "Check the kitchen one more time."
+        },
+        "Mia looks around the kitchen.": {
+            "key": "picnic-0070",
+            "en": "Mia looks around the kitchen."
+        },
+        "The blanket is in Grandpa's bag. The juice is in the bag. The apples are in the bag.": {
+            "key": "picnic-0071",
+            "en": "The blanket is in Grandpa's bag. The juice is in the bag. The apples are in the bag."
+        },
+        "But the box with the sandwiches is still on the table!": {
+            "key": "picnic-0072",
+            "en": "But the box with the sandwiches is still on the table!"
+        },
+        "@mia Grandpa! The sandwiches!": {
+            "key": "picnic-0073",
+            "en": "Grandpa! The sandwiches!"
+        },
+        "@leo Oh no! Thank you, Mia. A picnic without sandwiches is just a walk.": {
+            "key": "picnic-0074",
+            "en": "Oh no! Thank you, Mia. A picnic without sandwiches is just a walk."
+        },
+        "Everything is ready. Let's go!": {
+            "key": "picnic-0075",
+            "en": "Everything is ready. Let's go!"
+        },
+        "@mia Everything is ready. Let's go!": {
+            "key": "picnic-0076",
+            "en": "Everything is ready. Let's go!"
+        },
+        "Toby looks at the table and barks. But nobody listens to Toby.": {
+            "key": "picnic-0077",
+            "en": "Toby looks at the table and barks. But nobody listens to Toby."
+        },
+        "At the door, Grandpa stops.": {
+            "key": "picnic-0078",
+            "en": "At the door, Grandpa stops."
+        },
+        "@leo Wait. Where are my glasses?": {
+            "key": "picnic-0079",
+            "en": "Wait. Where are my glasses?"
+        },
+        "He looks in his pockets. He looks in the bag. He looks under the sofa.": {
+            "key": "picnic-0080",
+            "en": "He looks in his pockets. He looks in the bag. He looks under the sofa."
+        },
+        "Where are Grandpa's glasses?": {
+            "key": "picnic-0081",
+            "en": "Where are Grandpa's glasses?"
+        },
+        "In the fridge.": {
+            "key": "picnic-0082",
+            "en": "In the fridge."
+        },
+        "On his head.": {
+            "key": "picnic-0083",
+            "en": "On his head."
+        },
+        "In the backpack.": {
+            "key": "picnic-0084",
+            "en": "In the backpack."
+        },
+        "Mia laughs.": {
+            "key": "picnic-0085",
+            "en": "Mia laughs."
+        },
+        "@mia Grandpa, your glasses are on your head!": {
+            "key": "picnic-0086",
+            "en": "Grandpa, your glasses are on your head!"
+        },
+        "@leo Ha! Every time!": {
+            "key": "picnic-0087",
+            "en": "Ha! Every time!"
+        },
+        "They leave the house. Toby runs in front of them.": {
+            "key": "picnic-0088",
+            "en": "They leave the house. Toby runs in front of them."
+        },
+        "At the end of the street, there are two paths to the hill.": {
+            "key": "picnic-0089",
+            "en": "At the end of the street, there are two paths to the hill."
+        },
+        "The forest path is short, but it is very steep.": {
+            "key": "picnic-0090",
+            "en": "The forest path is short, but it is very steep."
+        },
+        "The river path is long, but it is flat and pretty.": {
+            "key": "picnic-0091",
+            "en": "The river path is long, but it is flat and pretty."
+        },
+        "@leo Which path do we take, Mia? My legs are ready for anything.": {
+            "key": "picnic-0092",
+            "en": "Which path do we take, Mia? My legs are ready for anything."
+        },
+        "@leo Well... almost anything.": {
+            "key": "picnic-0093",
+            "en": "Well... almost anything."
+        },
+        "The forest path. It is short.": {
+            "key": "picnic-0094",
+            "en": "The forest path. It is short."
+        },
+        "The river path. It is pretty.": {
+            "key": "picnic-0095",
+            "en": "The river path. It is pretty."
+        },
+        "The forest is cool and quiet.": {
+            "key": "picnic-0096",
+            "en": "The forest is cool and quiet."
+        },
+        "Tall trees are all around them, and birds sing in the branches.": {
+            "key": "picnic-0097",
+            "en": "Tall trees are all around them, and birds sing in the branches."
+        },
+        "The path goes up, and up, and up.": {
+            "key": "picnic-0098",
+            "en": "The path goes up, and up, and up."
+        },
+        "After ten minutes, Grandpa stops. His face is red.": {
+            "key": "picnic-0099",
+            "en": "After ten minutes, Grandpa stops. His face is red."
+        },
+        "@leo Short... but... steep!": {
+            "key": "picnic-0100",
+            "en": "Short... but... steep!"
+        },
+        "There is a wooden bench next to the path.": {
+            "key": "picnic-0101",
+            "en": "There is a wooden bench next to the path."
+        },
+        "Take a break on the bench.": {
+            "key": "picnic-0102",
+            "en": "Take a break on the bench."
+        },
+        "Mia and Grandpa sit on the bench. Grandpa drinks some water.": {
+            "key": "picnic-0103",
+            "en": "Mia and Grandpa sit on the bench. Grandpa drinks some water."
+        },
+        "@leo I am hungry already. Do you remember my special sandwich?": {
+            "key": "picnic-0104",
+            "en": "I am hungry already. Do you remember my special sandwich?"
+        },
+        "What is in Grandpa's special sandwich?": {
+            "key": "picnic-0105",
+            "en": "What is in Grandpa's special sandwich?"
+        },
+        "Cheese, tomato, and onion.": {
+            "key": "picnic-0106",
+            "en": "Cheese, tomato, and onion."
+        },
+        "Cheese, honey, and onion.": {
+            "key": "picnic-0107",
+            "en": "Cheese, honey, and onion."
+        },
+        "Honey, banana, and cheese.": {
+            "key": "picnic-0108",
+            "en": "Honey, banana, and cheese."
+        },
+        "@leo Yes! Cheese, honey, and onion. The best sandwich in the world.": {
+            "key": "picnic-0109",
+            "en": "Yes! Cheese, honey, and onion. The best sandwich in the world."
+        },
+        "A squirrel comes down from a tree. It looks at Grandpa's bag.": {
+            "key": "picnic-0110",
+            "en": "A squirrel comes down from a tree. It looks at Grandpa's bag."
+        },
+        "@leo Sorry, my friend. No sandwiches for squirrels.": {
+            "key": "picnic-0111",
+            "en": "Sorry, my friend. No sandwiches for squirrels."
+        },
+        "Then Toby sees the squirrel.": {
+            "key": "picnic-0112",
+            "en": "Then Toby sees the squirrel."
+        },
+        "Toby runs! The squirrel runs up the tree.": {
+            "key": "picnic-0113",
+            "en": "Toby runs! The squirrel runs up the tree."
+        },
+        "Toby sits under the tree and waits. And waits. And waits.": {
+            "key": "picnic-0114",
+            "en": "Toby sits under the tree and waits. And waits. And waits."
+        },
+        "@mia Toby, the squirrel lives there. It is not coming down.": {
+            "key": "picnic-0115",
+            "en": "Toby, the squirrel lives there. It is not coming down."
+        },
+        "Keep walking. Grandpa can do it!": {
+            "key": "picnic-0116",
+            "en": "Keep walking. Grandpa can do it!"
+        },
+        "@mia Come on, Grandpa! You can do it!": {
+            "key": "picnic-0117",
+            "en": "Come on, Grandpa! You can do it!"
+        },
+        "@leo Of course I can! I am only seventy!": {
+            "key": "picnic-0118",
+            "en": "Of course I can! I am only seventy!"
+        },
+        "Grandpa walks slowly, but he doesn't stop. Mia holds his hand.": {
+            "key": "picnic-0119",
+            "en": "Grandpa walks slowly, but he doesn't stop. Mia holds his hand."
+        },
+        "Suddenly, Mia stops. Between the trees, there is a deer.": {
+            "key": "picnic-0120",
+            "en": "Suddenly, Mia stops. Between the trees, there is a deer."
+        },
+        "It looks at them for a moment. Nobody moves. Not even Toby.": {
+            "key": "picnic-0121",
+            "en": "It looks at them for a moment. Nobody moves. Not even Toby."
+        },
+        "Then the deer turns and runs away into the forest.": {
+            "key": "picnic-0122",
+            "en": "Then the deer turns and runs away into the forest."
+        },
+        "@mia Grandpa, did you see that?": {
+            "key": "picnic-0123",
+            "en": "Grandpa, did you see that?"
+        },
+        "@leo I did. That is why I love this path.": {
+            "key": "picnic-0124",
+            "en": "I did. That is why I love this path."
+        },
+        "Finally, the trees end. They are at the top of the hill.": {
+            "key": "picnic-0125",
+            "en": "Finally, the trees end. They are at the top of the hill."
+        },
+        "The river path is long and flat.": {
+            "key": "picnic-0126",
+            "en": "The river path is long and flat."
+        },
+        "The water is clear, and the sun shines on it.": {
+            "key": "picnic-0127",
+            "en": "The water is clear, and the sun shines on it."
+        },
+        "Toby drinks from the river.": {
+            "key": "picnic-0128",
+            "en": "Toby drinks from the river."
+        },
+        "On the water, there is a mother duck with her ducklings.": {
+            "key": "picnic-0129",
+            "en": "On the water, there is a mother duck with her ducklings."
+        },
+        "One, two, three, four, five ducklings!": {
+            "key": "picnic-0130",
+            "en": "One, two, three, four, five ducklings!"
+        },
+        "They swim in a line behind their mother.": {
+            "key": "picnic-0131",
+            "en": "They swim in a line behind their mother."
+        },
+        "@mia They are so cute!": {
+            "key": "picnic-0132",
+            "en": "They are so cute!"
+        },
+        "@leo Look at the last one. It is always late. Like me!": {
+            "key": "picnic-0133",
+            "en": "Look at the last one. It is always late. Like me!"
+        },
+        "How many ducklings are there?": {
+            "key": "picnic-0134",
+            "en": "How many ducklings are there?"
+        },
+        "Three.": {
+            "key": "picnic-0135",
+            "en": "Three."
+        },
+        "Five.": {
+            "key": "picnic-0136",
+            "en": "Five."
+        },
+        "Seven.": {
+            "key": "picnic-0137",
+            "en": "Seven."
+        },
+        "Yes, there are five ducklings.": {
+            "key": "picnic-0138",
+            "en": "Yes, there are five ducklings."
+        },
+        "A little further, a girl is crying next to the river. Her dad is with her.": {
+            "key": "picnic-0139",
+            "en": "A little further, a girl is crying next to the river. Her dad is with her."
+        },
+        "A red ball is in the water, near the grass. Slowly, the river takes it away.": {
+            "key": "picnic-0140",
+            "en": "A red ball is in the water, near the grass. Slowly, the river takes it away."
+        },
+        "The dad tries to get the ball with a stick, but the stick is too short.": {
+            "key": "picnic-0141",
+            "en": "The dad tries to get the ball with a stick, but the stick is too short."
+        },
+        "@lina My ball! My ball!": {
+            "key": "picnic-0142",
+            "en": "My ball! My ball!"
+        },
+        "Help them.": {
+            "key": "picnic-0143",
+            "en": "Help them."
+        },
+        "@mia Wait! I can help!": {
+            "key": "picnic-0144",
+            "en": "Wait! I can help!"
+        },
+        "Mia takes the umbrella out of her backpack.": {
+            "key": "picnic-0145",
+            "en": "Mia takes the umbrella out of her backpack."
+        },
+        "She uses the handle like a hook and pulls the ball out of the water.": {
+            "key": "picnic-0146",
+            "en": "She uses the handle like a hook and pulls the ball out of the water."
+        },
+        "@leo Very clever! An umbrella is useful when it is sunny too.": {
+            "key": "picnic-0147",
+            "en": "Very clever! An umbrella is useful when it is sunny too."
+        },
+        "@mia Toby! Get the ball!": {
+            "key": "picnic-0148",
+            "en": "Toby! Get the ball!"
+        },
+        "Toby jumps into the river. Splash!": {
+            "key": "picnic-0149",
+            "en": "Toby jumps into the river. Splash!"
+        },
+        "He swims to the ball and brings it back in his mouth.": {
+            "key": "picnic-0150",
+            "en": "He swims to the ball and brings it back in his mouth."
+        },
+        "Then he shakes himself. Now everybody is wet.": {
+            "key": "picnic-0151",
+            "en": "Then he shakes himself. Now everybody is wet."
+        },
+        "The girl stops crying. She laughs.": {
+            "key": "picnic-0152",
+            "en": "The girl stops crying. She laughs."
+        },
+        "@lina Thank you! My name is Lina.": {
+            "key": "picnic-0153",
+            "en": "Thank you! My name is Lina."
+        },
+        "@dad Thank you so much! We are going to the hill too. Maybe we see you there!": {
+            "key": "picnic-0154",
+            "en": "Thank you so much! We are going to the hill too. Maybe we see you there!"
+        },
+        "Keep walking. The dad can do it.": {
+            "key": "picnic-0155",
+            "en": "Keep walking. The dad can do it."
+        },
+        "Mia and Grandpa walk on.": {
+            "key": "picnic-0156",
+            "en": "Mia and Grandpa walk on."
+        },
+        "Behind them, the dad takes off his shoes and walks into the river.": {
+            "key": "picnic-0157",
+            "en": "Behind them, the dad takes off his shoes and walks into the river."
+        },
+        "@dad Ahh! Cold! Cold, cold, cold!": {
+            "key": "picnic-0158",
+            "en": "Ahh! Cold! Cold, cold, cold!"
+        },
+        "He gets the ball. The girl laughs and claps.": {
+            "key": "picnic-0159",
+            "en": "He gets the ball. The girl laughs and claps."
+        },
+        "@dad Here you are, Lina. Your ball. And my very cold feet.": {
+            "key": "picnic-0273",
+            "en": "Here you are, Lina. Your ball. And my very cold feet."
+        },
+        "@leo Poor man. The river is very cold in spring.": {
+            "key": "picnic-0160",
+            "en": "Poor man. The river is very cold in spring."
+        },
+        "The path goes slowly up, and finally they are at the top of the hill.": {
+            "key": "picnic-0161",
+            "en": "The path goes slowly up, and finally they are at the top of the hill."
+        },
+        "At the top of the hill, there is the big old tree.": {
+            "key": "picnic-0162",
+            "en": "At the top of the hill, there is the big old tree."
+        },
+        "The grass is green and soft.": {
+            "key": "picnic-0163",
+            "en": "The grass is green and soft."
+        },
+        "Mia can see the whole town: the houses, the school, the river, and the forest.": {
+            "key": "picnic-0164",
+            "en": "Mia can see the whole town: the houses, the school, the river, and the forest."
+        },
+        "Grandpa puts the blanket under the tree.": {
+            "key": "picnic-0165",
+            "en": "Grandpa puts the blanket under the tree."
+        },
+        "@leo Lunch time!": {
+            "key": "picnic-0166",
+            "en": "Lunch time!"
+        },
+        "Grandpa takes the box out of his bag.": {
+            "key": "picnic-0167",
+            "en": "Grandpa takes the box out of his bag."
+        },
+        "@leo Sandwiches for everybody! Well, not for Toby.": {
+            "key": "picnic-0168",
+            "en": "Sandwiches for everybody! Well, not for Toby."
+        },
+        "Mia takes a big bite of her special sandwich.": {
+            "key": "picnic-0169",
+            "en": "Mia takes a big bite of her special sandwich."
+        },
+        "Cheese, honey, and onion...": {
+            "key": "picnic-0170",
+            "en": "Cheese, honey, and onion..."
+        },
+        "She thinks for a moment. Grandpa watches her.": {
+            "key": "picnic-0171",
+            "en": "She thinks for a moment. Grandpa watches her."
+        },
+        "@mia Grandpa... this is really good!": {
+            "key": "picnic-0172",
+            "en": "Grandpa... this is really good!"
+        },
+        "@leo I told you! Nobody believes me. Not about my knee, not about my sandwiches.": {
+            "key": "picnic-0173",
+            "en": "I told you! Nobody believes me. Not about my knee, not about my sandwiches."
+        },
+        "Mia eats her cheese and tomato sandwich. It is simple and very good.": {
+            "key": "picnic-0174",
+            "en": "Mia eats her cheese and tomato sandwich. It is simple and very good."
+        },
+        "Grandpa eats his special sandwich with a big smile.": {
+            "key": "picnic-0175",
+            "en": "Grandpa eats his special sandwich with a big smile."
+        },
+        "@leo Do you want to try a little bit?": {
+            "key": "picnic-0176",
+            "en": "Do you want to try a little bit?"
+        },
+        "Yes, a little bit.": {
+            "key": "picnic-0177",
+            "en": "Yes, a little bit."
+        },
+        "Mia takes a small bite.": {
+            "key": "picnic-0178",
+            "en": "Mia takes a small bite."
+        },
+        "@mia Hmm... it is strange. But it is good!": {
+            "key": "picnic-0179",
+            "en": "Hmm... it is strange. But it is good!"
+        },
+        "@leo Next time, you have a special sandwich too.": {
+            "key": "picnic-0180",
+            "en": "Next time, you have a special sandwich too."
+        },
+        "No, thank you!": {
+            "key": "picnic-0181",
+            "en": "No, thank you!"
+        },
+        "@mia No, thank you!": {
+            "key": "picnic-0182",
+            "en": "No, thank you!"
+        },
+        "@leo More for me!": {
+            "key": "picnic-0183",
+            "en": "More for me!"
+        },
+        "Grandpa looks in his bag. He looks again.": {
+            "key": "picnic-0184",
+            "en": "Grandpa looks in his bag. He looks again."
+        },
+        "@leo Mia... where are the sandwiches?": {
+            "key": "picnic-0185",
+            "en": "Mia... where are the sandwiches?"
+        },
+        "They look in the bag together.": {
+            "key": "picnic-0186",
+            "en": "They look in the bag together."
+        },
+        "There is a bottle of juice and three apples. No sandwiches.": {
+            "key": "picnic-0187",
+            "en": "There is a bottle of juice and three apples. No sandwiches."
+        },
+        "Mia remembers the box on the kitchen table. And Toby, barking next to it.": {
+            "key": "picnic-0188",
+            "en": "Mia remembers the box on the kitchen table. And Toby, barking next to it."
+        },
+        "@mia Toby knew! He wanted to tell us!": {
+            "key": "picnic-0189",
+            "en": "Toby knew! He wanted to tell us!"
+        },
+        "@leo Toby, why didn't you say something?": {
+            "key": "picnic-0190",
+            "en": "Toby, why didn't you say something?"
+        },
+        "Toby looks at Grandpa and wags his tail.": {
+            "key": "picnic-0191",
+            "en": "Toby looks at Grandpa and wags his tail."
+        },
+        "Then they hear a voice.": {
+            "key": "picnic-0192",
+            "en": "Then they hear a voice."
+        },
+        "@lina Hello! Hello!": {
+            "key": "picnic-0193",
+            "en": "Hello! Hello!"
+        },
+        "It is Lina, the girl from the river, with her dad.": {
+            "key": "picnic-0194",
+            "en": "It is Lina, the girl from the river, with her dad."
+        },
+        "@dad Can we sit with you? The view here is the best.": {
+            "key": "picnic-0195",
+            "en": "Can we sit with you? The view here is the best."
+        },
+        "@leo Of course! But I am sorry, we only have apples. Our sandwiches are at home.": {
+            "key": "picnic-0196",
+            "en": "Of course! But I am sorry, we only have apples. Our sandwiches are at home."
+        },
+        "@dad No problem! My wife always makes too much food.": {
+            "key": "picnic-0197",
+            "en": "No problem! My wife always makes too much food."
+        },
+        "He opens a big bag: bread, cheese, eggs, fruit, and a chocolate cake.": {
+            "key": "picnic-0198",
+            "en": "He opens a big bag: bread, cheese, eggs, fruit, and a chocolate cake."
+        },
+        "@dad Please, take some. You helped Lina.": {
+            "key": "picnic-0199",
+            "en": "Please, take some. You helped Lina."
+        },
+        "@dad Please, take some. There is a lot.": {
+            "key": "picnic-0200",
+            "en": "Please, take some. There is a lot."
+        },
+        "Everybody eats together. Even Toby gets a little piece of bread.": {
+            "key": "picnic-0201",
+            "en": "Everybody eats together. Even Toby gets a little piece of bread."
+        },
+        "@leo Well... we have apples and juice.": {
+            "key": "picnic-0202",
+            "en": "Well... we have apples and juice."
+        },
+        "Mia, Grandpa, and Toby sit on the blanket and eat the apples.": {
+            "key": "picnic-0203",
+            "en": "Mia, Grandpa, and Toby sit on the blanket and eat the apples."
+        },
+        "It is a small lunch, but the view is big.": {
+            "key": "picnic-0204",
+            "en": "It is a small lunch, but the view is big."
+        },
+        "@leo Next time, you check the kitchen before we leave. Or we listen to Toby.": {
+            "key": "picnic-0205",
+            "en": "Next time, you check the kitchen before we leave. Or we listen to Toby."
+        },
+        "After lunch, the sky changes.": {
+            "key": "picnic-0206",
+            "en": "After lunch, the sky changes."
+        },
+        "Big grey clouds come from behind the hill.": {
+            "key": "picnic-0207",
+            "en": "Big grey clouds come from behind the hill."
+        },
+        "@leo Here it comes!": {
+            "key": "picnic-0208",
+            "en": "Here it comes!"
+        },
+        "The first drops of rain fall on the blanket.": {
+            "key": "picnic-0209",
+            "en": "The first drops of rain fall on the blanket."
+        },
+        "@mia Your knee is right, Grandpa!": {
+            "key": "picnic-0210",
+            "en": "Your knee is right, Grandpa!"
+        },
+        "@leo Of course it is. My knee is never wrong.": {
+            "key": "picnic-0211",
+            "en": "Of course it is. My knee is never wrong."
+        },
+        "@mia But the radio said sunny!": {
+            "key": "picnic-0212",
+            "en": "But the radio said sunny!"
+        },
+        "@leo The radio doesn't have a knee.": {
+            "key": "picnic-0213",
+            "en": "The radio doesn't have a knee."
+        },
+        "Mia opens the umbrella. It is big enough for two people. And a dog, almost.": {
+            "key": "picnic-0214",
+            "en": "Mia opens the umbrella. It is big enough for two people. And a dog, almost."
+        },
+        "Mia puts on her warm jacket.": {
+            "key": "picnic-0215",
+            "en": "Mia puts on her warm jacket."
+        },
+        "They sit close to the tree trunk. The big branches stop most of the rain.": {
+            "key": "picnic-0216",
+            "en": "They sit close to the tree trunk. The big branches stop most of the rain."
+        },
+        "It rains and rains.": {
+            "key": "picnic-0217",
+            "en": "It rains and rains."
+        },
+        "@leo We can go home now, or we can wait. Maybe the rain stops soon.": {
+            "key": "picnic-0218",
+            "en": "We can go home now, or we can wait. Maybe the rain stops soon."
+        },
+        "Wait under the tree.": {
+            "key": "picnic-0219",
+            "en": "Wait under the tree."
+        },
+        "Go home.": {
+            "key": "picnic-0220",
+            "en": "Go home."
+        },
+        "Mia is warm and dry. She listens to the rain. It is a nice sound.": {
+            "key": "picnic-0221",
+            "en": "Mia is warm and dry. She listens to the rain. It is a nice sound."
+        },
+        "Mia is a little wet and a little cold. She sits close to Grandpa.": {
+            "key": "picnic-0222",
+            "en": "Mia is a little wet and a little cold. She sits close to Grandpa."
+        },
+        "Grandpa gives her his scarf.": {
+            "key": "picnic-0223",
+            "en": "Grandpa gives her his scarf."
+        },
+        "After fifteen minutes, the rain stops.": {
+            "key": "picnic-0224",
+            "en": "After fifteen minutes, the rain stops."
+        },
+        "The clouds go away, and the sun comes back.": {
+            "key": "picnic-0225",
+            "en": "The clouds go away, and the sun comes back."
+        },
+        "Then Mia sees something in the sky.": {
+            "key": "picnic-0226",
+            "en": "Then Mia sees something in the sky."
+        },
+        "@mia Grandpa, look! A rainbow!": {
+            "key": "picnic-0227",
+            "en": "Grandpa, look! A rainbow!"
+        },
+        "A big rainbow is over the town, from the river to the forest.": {
+            "key": "picnic-0228",
+            "en": "A big rainbow is over the town, from the river to the forest."
+        },
+        "@leo You see? Rain is not so bad.": {
+            "key": "picnic-0229",
+            "en": "You see? Rain is not so bad."
+        },
+        "Now the sun is hot again, and there is a nice wind.": {
+            "key": "picnic-0230",
+            "en": "Now the sun is hot again, and there is a nice wind."
+        },
+        "Mia takes out the sun hat. Grandpa takes it and puts it on his head.": {
+            "key": "picnic-0231",
+            "en": "Mia takes out the sun hat. Grandpa takes it and puts it on his head."
+        },
+        "It is much too small for him. Mia laughs and laughs.": {
+            "key": "picnic-0232",
+            "en": "It is much too small for him. Mia laughs and laughs."
+        },
+        "@leo What? I look very good.": {
+            "key": "picnic-0233",
+            "en": "What? I look very good."
+        },
+        "Mia throws the ball for Toby. Toby runs, jumps, and rolls in the wet grass.": {
+            "key": "picnic-0234",
+            "en": "Mia throws the ball for Toby. Toby runs, jumps, and rolls in the wet grass."
+        },
+        "Soon Toby is very happy and very dirty.": {
+            "key": "picnic-0235",
+            "en": "Soon Toby is very happy and very dirty."
+        },
+        "@leo And now there is wind. Perfect for my old kite!": {
+            "key": "picnic-0236",
+            "en": "And now there is wind. Perfect for my old kite!"
+        },
+        "Mia takes the kite out of her backpack.": {
+            "key": "picnic-0237",
+            "en": "Mia takes the kite out of her backpack."
+        },
+        "Grandpa holds the kite, and Mia runs with the string.": {
+            "key": "picnic-0238",
+            "en": "Grandpa holds the kite, and Mia runs with the string."
+        },
+        "The kite goes up, up, up into the blue sky.": {
+            "key": "picnic-0239",
+            "en": "The kite goes up, up, up into the blue sky."
+        },
+        "Lina and her dad are on the hill too, under another tree.": {
+            "key": "picnic-0274",
+            "en": "Lina and her dad are on the hill too, under another tree."
+        },
+        "Lina comes and watches with big eyes.": {
+            "key": "picnic-0240",
+            "en": "Lina comes and watches with big eyes."
+        },
+        "@lina Can I try?": {
+            "key": "picnic-0241",
+            "en": "Can I try?"
+        },
+        "@mia Of course! Hold the string like this.": {
+            "key": "picnic-0242",
+            "en": "Of course! Hold the string like this."
+        },
+        "Lina flies the kite. She laughs all the time.": {
+            "key": "picnic-0243",
+            "en": "Lina flies the kite. She laughs all the time."
+        },
+        "@leo Look at it! It is the most beautiful kite in the sky.": {
+            "key": "picnic-0244",
+            "en": "Look at it! It is the most beautiful kite in the sky."
+        },
+        "@mia Grandpa, it is the only kite in the sky.": {
+            "key": "picnic-0245",
+            "en": "Grandpa, it is the only kite in the sky."
+        },
+        "@leo Then it is easy to be the most beautiful!": {
+            "key": "picnic-0246",
+            "en": "Then it is easy to be the most beautiful!"
+        },
+        "In the evening, the sky is orange and pink.": {
+            "key": "picnic-0247",
+            "en": "In the evening, the sky is orange and pink."
+        },
+        "Mia, Grandpa, and Toby walk home slowly.": {
+            "key": "picnic-0248",
+            "en": "Mia, Grandpa, and Toby walk home slowly."
+        },
+        "Everybody is tired and happy.": {
+            "key": "picnic-0249",
+            "en": "Everybody is tired and happy."
+        },
+        "@mia Grandpa, this is the best picnic of the year.": {
+            "key": "picnic-0250",
+            "en": "Grandpa, this is the best picnic of the year."
+        },
+        "@leo The year? This is the best picnic of my life!": {
+            "key": "picnic-0251",
+            "en": "The year? This is the best picnic of my life!"
+        },
+        "@leo Next time, we take the forest path. I want to see if my legs are still young.": {
+            "key": "picnic-0252",
+            "en": "Next time, we take the forest path. I want to see if my legs are still young."
+        },
+        "@leo Next time, we take the river path. There are ducks there!": {
+            "key": "picnic-0253",
+            "en": "Next time, we take the river path. There are ducks there!"
+        },
+        "@leo Quick, Mia! Let's go!": {
+            "key": "picnic-0254",
+            "en": "Quick, Mia! Let's go!"
+        },
+        "Grandpa takes the blanket, and they walk down the hill as fast as they can.": {
+            "key": "picnic-0255",
+            "en": "Grandpa takes the blanket, and they walk down the hill as fast as they can."
+        },
+        "Toby runs in front of them. He loves the rain.": {
+            "key": "picnic-0256",
+            "en": "Toby runs in front of them. He loves the rain."
+        },
+        "At home, Grandpa is very wet, but Mia is almost dry.": {
+            "key": "picnic-0257",
+            "en": "At home, Grandpa is very wet, but Mia is almost dry."
+        },
+        "At home, everybody is very wet. Toby shakes himself in the kitchen.": {
+            "key": "picnic-0258",
+            "en": "At home, everybody is very wet. Toby shakes himself in the kitchen."
+        },
+        "@leo No, Toby! Not in the kitchen!": {
+            "key": "picnic-0259",
+            "en": "No, Toby! Not in the kitchen!"
+        },
+        "Grandpa makes hot chocolate.": {
+            "key": "picnic-0260",
+            "en": "Grandpa makes hot chocolate."
+        },
+        "Mia puts the blanket on the living room floor.": {
+            "key": "picnic-0261",
+            "en": "Mia puts the blanket on the living room floor."
+        },
+        "@mia Grandpa, we can have the picnic here!": {
+            "key": "picnic-0262",
+            "en": "Grandpa, we can have the picnic here!"
+        },
+        "They sit on the blanket with their hot chocolate.": {
+            "key": "picnic-0263",
+            "en": "They sit on the blanket with their hot chocolate."
+        },
+        "They eat the last two sandwiches.": {
+            "key": "picnic-0264",
+            "en": "They eat the last two sandwiches."
+        },
+        "The sandwiches are still on the kitchen table. They eat them on the living room floor.": {
+            "key": "picnic-0265",
+            "en": "The sandwiches are still on the kitchen table. They eat them on the living room floor."
+        },
+        "@leo You see? The sandwiches didn't want to go out in the rain.": {
+            "key": "picnic-0266",
+            "en": "You see? The sandwiches didn't want to go out in the rain."
+        },
+        "Toby sleeps next to them.": {
+            "key": "picnic-0267",
+            "en": "Toby sleeps next to them."
+        },
+        "Twenty minutes later, Mia looks out of the window.": {
+            "key": "picnic-0268",
+            "en": "Twenty minutes later, Mia looks out of the window."
+        },
+        "The sun is back, and there is a rainbow over the hill.": {
+            "key": "picnic-0269",
+            "en": "The sun is back, and there is a rainbow over the hill."
+        },
+        "@leo Of course. Now it is sunny.": {
+            "key": "picnic-0270",
+            "en": "Of course. Now it is sunny."
+        },
+        "@mia Can we go again next Saturday?": {
+            "key": "picnic-0271",
+            "en": "Can we go again next Saturday?"
+        },
+        "@leo Yes! And next Saturday, my knee says sun.": {
+            "key": "picnic-0272",
+            "en": "Yes! And next Saturday, my knee says sun."
+        }
+    },
+    "title": {
+        "key": "title-picnic",
+        "en": "The Picnic"
+    },
+    "speakers": {
+        "leo": {
+            "avatar": "oldman.svg",
+            "color": "#484"
+        },
+        "mia": {
+            "avatar": "woman.svg",
+            "color": "#a26",
+            "side": "right"
+        },
+        "radio": {
+            "avatar": "man4.svg",
+            "color": "#666"
+        },
+        "lina": {
+            "avatar": "woman.svg",
+            "color": "#288"
+        },
+        "dad": {
+            "avatar": "man3.svg",
+            "color": "#a62"
+        }
+    }
+}

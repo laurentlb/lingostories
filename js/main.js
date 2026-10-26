@@ -371,6 +371,7 @@ function itemImage(item) {
         case "chocolate": name = "chocolate-bar"; break;
         case "eggs": name = "egg"; break;
         case "carrots": name = "carrot"; break;
+        case "sandwiches": name = "sandwich"; break;
     }
     return `/img/items/${name}.svg`;
 }

@@ -4,7 +4,7 @@ import re
 from pathlib import Path
 
 
-SKIP_PREFIXES = ("//", "===", "->", "VAR ", "~", "$image", "$collect", "$audio")
+SKIP_PREFIXES = ("//", "=", "->", "VAR ", "LIST ", "~","$image", "$collect", "$audio")
 
 
 DEFAULT_SPEAKERS_BY_STORY = {
@@ -43,6 +43,13 @@ DEFAULT_SPEAKERS_BY_STORY = {
         "student2": {"avatar": "man3.svg", "color": "#a22"},
         "student3": {"avatar": "man5.svg", "color": "#2a2"},
     },
+    "picnic": {
+        "mia": {"avatar": "woman.svg", "color": "#a26", "side": "right"},
+        "leo": {"avatar": "oldman.svg", "color": "#484"},
+        "radio": {"avatar": "man4.svg", "color": "#666"},
+        "lina": {"avatar": "woman.svg", "color": "#288"},
+        "dad": {"avatar": "man3.svg", "color": "#a62"},
+    },
 }
 
 
@@ -52,7 +59,8 @@ def strip_tags(text):
 
 def clean_display_line(line):
     text = line.strip()
-    if not text or text == "-":
+    # Gathers: "-", "--" (nested), etc.
+    if not text or text.strip("-") == "":
         return None
     if text.startswith(SKIP_PREFIXES):
         return None
