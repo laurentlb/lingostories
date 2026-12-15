@@ -62,7 +62,8 @@ function checkStory(name) {
 
     const seen = new Map(); // text -> "line" | "choice"
     const images = new Set();
-    const collectibles = new Set();
+    // Read from the compiled story: random paths may miss some (e.g. in the best ending).
+    const collectibles = new Set([...json.matchAll(/\$collect ([\w./-]+)/g)].map((m) => m[1]));
     const questions = new Set();
     const badQuestions = new Set();
     const endings = new Map();
@@ -78,7 +79,6 @@ function checkStory(name) {
                 if (line === "") continue;
                 if (line.startsWith("$image") || line.startsWith("$collect")) {
                     images.add(line.split(" ")[1]);
-                    if (line.startsWith("$collect")) collectibles.add(line.split(" ")[1]);
                     continue;
                 }
                 if (line.startsWith("$audio")) continue;
@@ -135,6 +135,7 @@ function checkStory(name) {
         for (const u of unused) console.log(`    ${u}`);
     }
 
+    for (const img of collectibles) images.add(img);
     for (const img of images) {
         if (!fs.existsSync(path.join(root, "img", "stories", img))) {
             console.log(`  missing image: img/stories/${img}`);
