@@ -75,7 +75,7 @@ def copy_directories():
     static_dir = os.path.join(root_dir, "static")
 
     # Directories to copy
-    additional_dirs = ["img", "js", "edit", "stories", "doc", "py"]
+    additional_dirs = ["img", "js", "edit", "stories", "doc"]
 
     # Copy static files
     if os.path.exists(static_dir):
@@ -93,6 +93,12 @@ def copy_directories():
             print(f"Copied all contents from {src_dir} to {dest_dir}")
         else:
             print(f"Directory '{directory}' not found. Skipping.")
+
+    # Only publish the scripts used by the website. The other files in py/ are
+    # local tools, and some of them contain API keys.
+    os.makedirs(os.path.join(dist_dir, "py"), exist_ok=True)
+    for filename in [".htaccess", "translate_api.py"]:
+        shutil.copy2(os.path.join(root_dir, "py", filename), os.path.join(dist_dir, "py", filename))
 
     # Create relative symlinks for special directories
     for symlink in ["audio", "admin"]:
@@ -228,7 +234,8 @@ def start_server():
         daemon_threads = True  # Ensure threads are terminated when the server shuts down
 
     print(f"Serving at http://localhost:{PORT}")
-    with ThreadingTCPServer(("", PORT), Handler) as httpd:
+    # Only accept connections from this computer.
+    with ThreadingTCPServer(("127.0.0.1", PORT), Handler) as httpd:
         try:
             httpd.serve_forever()
         except KeyboardInterrupt:

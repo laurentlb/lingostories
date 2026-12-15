@@ -1,5 +1,12 @@
 ﻿audio - Copy
 py/secrets.py
+# Local files containing API keys
+py/_secrets.py
+py/molten-observer-*.json
+py/explain.py
+py/translate.py
+py/tts-old.py
+py/tts2.py
 /dist/
 audio/grocery
 audio/intro
