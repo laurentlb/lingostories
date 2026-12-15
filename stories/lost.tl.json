@@ -46,12 +46,6 @@
             "fr": "Objets perdus",
             "de": "Fundsachen"
         },
-        "You arrive at school, balancing your backpack on your shoulder.": {
-            "key": "lost-0002",
-            "en": "You arrive at school, balancing your backpack on your shoulder.",
-            "fr": "Tu arrives à l'école, ton sac à dos en équilibre sur l'épaule.",
-            "de": "Du kommst in der Schule an, den Rucksack auf der Schulter."
-        },
         "The morning bell will ring soon.": {
             "key": "lost-0003",
             "en": "The morning bell will ring soon.",
@@ -69,24 +63,6 @@
             "en": "Then you stop.",
             "fr": "Puis tu t'arrêtes.",
             "de": "Dann hältst du inne."
-        },
-        "Your red notebook with a banana sticker on the cover is gone!": {
-            "key": "lost-0006",
-            "en": "Your red notebook with a banana sticker on the cover is gone!",
-            "fr": "Ton cahier rouge avec un autocollant de banane sur la couverture a disparu !",
-            "de": "Dein rotes Heft mit dem Bananenaufkleber auf dem Umschlag ist weg!"
-        },
-        "This is not just any notebook.": {
-            "key": "lost-0007",
-            "en": "This is not just any notebook.",
-            "fr": "Ce n'est pas n'importe quel cahier.",
-            "de": "Das ist nicht irgendein Heft."
-        },
-        "It has your homework, your class notes, and even a few doodles.": {
-            "key": "lost-0008",
-            "en": "It has your homework, your class notes, and even a few doodles.",
-            "fr": "Il contient tes devoirs, tes notes de cours et même quelques gribouillages.",
-            "de": "Darin sind deine Hausaufgaben, deine Notizen aus dem Unterricht und sogar ein paar Kritzeleien."
         },
         "The teacher asked everyone to bring homework today.": {
             "key": "lost-0009",
@@ -106,35 +82,11 @@
             "fr": "Anna, ta meilleure amie, voit tes yeux écarquillés.",
             "de": "Anna, deine beste Freundin, sieht deine großen Augen."
         },
-        "@anna Whoa! What happened? You look like you saw a ghost.": {
-            "key": "lost-0012",
-            "en": "Whoa! What happened? You look like you saw a ghost.",
-            "fr": "Ouah ! Qu'est-ce qui s'est passé ? On dirait que tu as vu un fantôme.",
-            "de": "Wow! Was ist passiert? Du siehst aus, als hättest du ein Gespenst gesehen."
-        },
-        "@you My notebook. It is gone. All my homework is in there!": {
-            "key": "lost-0013",
-            "en": "My notebook. It is gone. All my homework is in there!",
-            "fr": "Mon cahier. Il a disparu. Tous mes devoirs sont dedans !",
-            "de": "Mein Heft. Es ist weg. Alle meine Hausaufgaben sind darin!"
-        },
-        "Anna gasps, then raises one eyebrow.": {
-            "key": "lost-0014",
-            "en": "Anna gasps, then raises one eyebrow.",
-            "fr": "Anna sursaute, puis lève un sourcil.",
-            "de": "Anna schnappt nach Luft und zieht dann eine Augenbraue hoch."
-        },
         "@anna Stay calm, detective. Every mystery begins with something missing.": {
             "key": "lost-0297",
             "en": "Stay calm, detective. Every mystery begins with something missing.",
             "fr": "Du calme, détective. Chaque mystère commence par quelque chose qui disparaît.",
             "de": "Ruhig bleiben, Detektiv. Jedes Rätsel beginnt damit, dass etwas fehlt."
-        },
-        "She puts her hand on her chin and walks in a small circle.": {
-            "key": "lost-0016",
-            "en": "She puts her hand on her chin and walks in a small circle.",
-            "fr": "Elle pose sa main sur son menton et tourne en petit cercle.",
-            "de": "Sie legt die Hand ans Kinn und läuft in einem kleinen Kreis."
         },
         "@anna Step one: look at the scene.": {
             "key": "lost-0017",
@@ -153,12 +105,6 @@
             "en": "Step three: follow the clues.",
             "fr": "Étape trois : suivre les indices.",
             "de": "Schritt drei: den Hinweisen folgen."
-        },
-        "Even though you are nervous, you smile. Anna always makes things funny.": {
-            "key": "lost-0020",
-            "en": "Even though you are nervous, you smile. Anna always makes things funny.",
-            "fr": "Même si tu es nerveux, tu souris. Anna arrive toujours à rendre les choses drôles.",
-            "de": "Obwohl du nervös bist, lächelst du. Anna macht alles immer lustig."
         },
         "@anna We can solve this together. Where should we start?": {
             "key": "lost-0298",
@@ -184,24 +130,6 @@
             "fr": "Chercher dans la salle de classe.",
             "de": "Im Klassenzimmer suchen."
         },
-        "You look around the classroom before leaving.": {
-            "key": "lost-0025",
-            "en": "You look around the classroom before leaving.",
-            "fr": "Avant de partir, tu regardes autour de toi dans la salle de classe.",
-            "de": "Bevor du gehst, siehst du dich im Klassenzimmer um."
-        },
-        "The teacher has not arrived yet.": {
-            "key": "lost-0303",
-            "en": "The teacher has not arrived yet.",
-            "fr": "Le professeur n'est pas encore arrivé.",
-            "de": "Der Lehrer ist noch nicht da."
-        },
-        "The students are talking, throwing paper airplanes, and sneaking snacks.": {
-            "key": "lost-0027",
-            "en": "The students are talking, throwing paper airplanes, and sneaking snacks.",
-            "fr": "Les élèves parlent, lancent des avions en papier et grignotent en cachette.",
-            "de": "Die Schüler reden, werfen Papierflieger und naschen heimlich."
-        },
         "@anna Good idea, detective. Always start where it happened.": {
             "key": "lost-0028",
             "en": "Good idea, detective. Always start where it happened.",
@@ -214,47 +142,11 @@
             "fr": "Jeter un œil dans le bureau du professeur.",
             "de": "Einen Blick in das Lehrerpult werfen."
         },
-        "Check the classroom lost-and-found box.": {
-            "key": "lost-0030",
-            "en": "Check the classroom lost-and-found box.",
-            "fr": "Vérifier la boîte des objets perdus de la classe.",
-            "de": "In der Fundkiste der Klasse nachsehen."
-        },
         "Ask a classmate nearby.": {
             "key": "lost-0031",
             "en": "Ask a classmate nearby.",
             "fr": "Demander à un camarade à côté.",
             "de": "Einen Mitschüler in der Nähe fragen."
-        },
-        "You pull gently on the teacher's desk drawer.": {
-            "key": "lost-0315",
-            "en": "You pull gently on the teacher's desk drawer.",
-            "fr": "Tu tires doucement sur le tiroir du bureau du professeur.",
-            "de": "Du ziehst vorsichtig an der Schublade des Lehrerpults."
-        },
-        "It squeaks open.": {
-            "key": "lost-0033",
-            "en": "It squeaks open.",
-            "fr": "Il s'ouvre en grinçant.",
-            "de": "Sie geht quietschend auf."
-        },
-        "Papers, chalk, and... a notebook!": {
-            "key": "lost-0319",
-            "en": "Papers, chalk, and... a notebook!",
-            "fr": "Des papiers, de la craie et... un cahier !",
-            "de": "Papiere, Kreide und... ein Heft!"
-        },
-        "Your heart jumps, until you see it is orange, not red.": {
-            "key": "lost-0320",
-            "en": "Your heart jumps, until you see it is orange, not red.",
-            "fr": "Ton cœur fait un bond, jusqu'à ce que tu voies qu'il est orange, pas rouge.",
-            "de": "Dein Herz macht einen Sprung, bis du siehst, dass es orange ist und nicht rot."
-        },
-        "Anna laughs.": {
-            "key": "lost-0036",
-            "en": "Anna laughs.",
-            "fr": "Anna rit.",
-            "de": "Anna lacht."
         },
         "@anna Detective note: wrong color.": {
             "key": "lost-0037",
@@ -262,41 +154,11 @@
             "fr": "Note de détective : mauvaise couleur.",
             "de": "Notiz für Detektive: falsche Farbe."
         },
-        "@anna Close, but not the one.": {
-            "key": "lost-0038",
-            "en": "Close, but not the one.",
-            "fr": "Presque, mais ce n'est pas le bon.",
-            "de": "Knapp daneben, aber nicht das richtige."
-        },
-        "You sigh and slide the orange notebook back. At least you tried.": {
-            "key": "lost-0039",
-            "en": "You sigh and slide the orange notebook back. At least you tried.",
-            "fr": "Tu soupires et remets le cahier orange à sa place. Au moins, tu as essayé.",
-            "de": "Du seufzt und legst das orange Heft zurück. Immerhin hast du es versucht."
-        },
         "At the back of the room, there is a dusty lost-and-found box.": {
             "key": "lost-0321",
             "en": "At the back of the room, there is a dusty lost-and-found box.",
             "fr": "Au fond de la salle, il y a une boîte des objets perdus pleine de poussière.",
             "de": "Hinten im Raum steht eine staubige Fundkiste."
-        },
-        "You dig through scarves, socks, a broken calculator, and an old lunchbox that smells strange.": {
-            "key": "lost-0041",
-            "en": "You dig through scarves, socks, a broken calculator, and an old lunchbox that smells strange.",
-            "fr": "Tu fouilles parmi des écharpes, des chaussettes, une calculatrice cassée et une vieille boîte à repas qui sent bizarre.",
-            "de": "Du wühlst dich durch Schals, Socken, einen kaputten Taschenrechner und eine alte Brotdose, die komisch riecht."
-        },
-        "At the bottom, you find a crumpled page with your handwriting on it!": {
-            "key": "lost-0042",
-            "en": "At the bottom, you find a crumpled page with your handwriting on it!",
-            "fr": "Au fond, tu trouves une page froissée avec ton écriture dessus !",
-            "de": "Ganz unten findest du eine zerknitterte Seite mit deiner Handschrift!"
-        },
-        "Anna claps her hands.": {
-            "key": "lost-0043",
-            "en": "Anna claps her hands.",
-            "fr": "Anna tape dans ses mains.",
-            "de": "Anna klatscht in die Hände."
         },
         "@anna Nice! One clue found.": {
             "key": "lost-0044",
@@ -316,12 +178,6 @@
             "fr": "Tu mets la page dans ta poche et tu sors.",
             "de": "Du steckst die Seite in die Tasche und gehst hinaus."
         },
-        "You lean toward a classmate drawing in his notebook.": {
-            "key": "lost-0047",
-            "en": "You lean toward a classmate drawing in his notebook.",
-            "fr": "Tu te penches vers un camarade qui dessine dans son cahier.",
-            "de": "Du beugst dich zu einem Mitschüler, der in sein Heft zeichnet."
-        },
         "@you Hey, have you seen a red notebook with a banana sticker?": {
             "key": "lost-0048",
             "en": "Hey, have you seen a red notebook with a banana sticker?",
@@ -334,24 +190,6 @@
             "fr": "Bien sûr. Le voilà.",
             "de": "Klar. Hier ist es."
         },
-        "Excited, you grab it and open it.": {
-            "key": "lost-0050",
-            "en": "Excited, you grab it and open it.",
-            "fr": "Tout excité, tu l'attrapes et tu l'ouvres.",
-            "de": "Aufgeregt greifst du danach und schlägst es auf."
-        },
-        "But that notebook is full of silly banana drawings, some with sunglasses, others with mustaches.": {
-            "key": "lost-0051",
-            "en": "But that notebook is full of silly banana drawings, some with sunglasses, others with mustaches.",
-            "fr": "Mais ce cahier est rempli de dessins ridicules de bananes, certaines avec des lunettes de soleil, d'autres avec des moustaches.",
-            "de": "Aber das Heft ist voller alberner Bananenzeichnungen, manche mit Sonnenbrille, andere mit Schnurrbart."
-        },
-        "Anna nearly falls over laughing.": {
-            "key": "lost-0052",
-            "en": "Anna nearly falls over laughing.",
-            "fr": "Anna rit tellement qu'elle manque de tomber.",
-            "de": "Anna fällt vor Lachen fast um."
-        },
         "@anna It is the Banana Gang! Case closed!": {
             "key": "lost-0053",
             "en": "It is the Banana Gang! Case closed!",
@@ -363,12 +201,6 @@
             "en": "Gotcha! That is my art project.",
             "fr": "Je t'ai eu ! C'est mon projet d'arts plastiques.",
             "de": "Reingelegt! Das ist mein Kunstprojekt."
-        },
-        "He laughs as you roll your eyes.": {
-            "key": "lost-0055",
-            "en": "He laughs as you roll your eyes.",
-            "fr": "Il rit pendant que tu lèves les yeux au ciel.",
-            "de": "Er lacht, während du die Augen verdrehst."
         },
         "A prank, but at least it makes you smile.": {
             "key": "lost-0056",
@@ -412,12 +244,6 @@
             "fr": "Les détectives doivent travailler en silence... sauf s'ils trouvent quelque chose d'important.",
             "de": "Detektive müssen leise arbeiten... außer sie finden etwas Großes."
         },
-        "She tiptoes forward, clearly enjoying herself.": {
-            "key": "lost-0063",
-            "en": "She tiptoes forward, clearly enjoying herself.",
-            "fr": "Elle s'avance sur la pointe des pieds, visiblement amusée.",
-            "de": "Sie schleicht auf Zehenspitzen voran und hat sichtlich Spaß."
-        },
         "Ask the librarian.": {
             "key": "lost-0064",
             "en": "Ask the librarian.",
@@ -442,18 +268,6 @@
             "fr": "Parler au camarade dans le coin.",
             "de": "Mit dem Mitschüler in der Ecke sprechen."
         },
-        "You walk to the desk and explain about your missing notebook.": {
-            "key": "lost-0068",
-            "en": "You walk to the desk and explain about your missing notebook.",
-            "fr": "Tu t'approches du bureau et expliques que ton cahier a disparu.",
-            "de": "Du gehst zum Schalter und erzählst von deinem verschwundenen Heft."
-        },
-        "The librarian adjusts her glasses and leans closer.": {
-            "key": "lost-0069",
-            "en": "The librarian adjusts her glasses and leans closer.",
-            "fr": "La bibliothécaire ajuste ses lunettes et se penche vers toi.",
-            "de": "Die Bibliothekarin rückt ihre Brille zurecht und beugt sich vor."
-        },
         "@librarian Hmm... I saw a red notebook with a banana sticker.": {
             "key": "lost-0070",
             "en": "Hmm... I saw a red notebook with a banana sticker.",
@@ -466,23 +280,11 @@
             "fr": "Des pages tombaient partout.",
             "de": "Überall sind Seiten herausgefallen."
         },
-        "She opens a drawer and gives you a loose sheet.": {
-            "key": "lost-0072",
-            "en": "She opens a drawer and gives you a loose sheet.",
-            "fr": "Elle ouvre un tiroir et te donne une feuille volante.",
-            "de": "Sie öffnet eine Schublade und gibt dir ein loses Blatt."
-        },
         "@librarian This fell on the floor when the janitor walked by.": {
             "key": "lost-0073",
             "en": "This fell on the floor when the janitor walked by.",
             "fr": "Ceci est tombé par terre quand le concierge est passé.",
             "de": "Das ist auf den Boden gefallen, als der Hausmeister vorbeiging."
-        },
-        "Anna gasps softly.": {
-            "key": "lost-0074",
-            "en": "Anna gasps softly.",
-            "fr": "Anna retient un petit cri de surprise.",
-            "de": "Anna schnappt leise nach Luft."
         },
         "@anna The janitor! He is everywhere.": {
             "key": "lost-0323",
@@ -490,53 +292,11 @@
             "fr": "Le concierge ! Il est partout.",
             "de": "Der Hausmeister! Er ist überall."
         },
-        "The librarian smiles a little.": {
-            "key": "lost-0076",
-            "en": "The librarian smiles a little.",
-            "fr": "La bibliothécaire sourit légèrement.",
-            "de": "Die Bibliothekarin lächelt ein wenig."
-        },
-        "@librarian He moves all around the school. He is always taping things to the notice boards.": {
-            "key": "lost-0077",
-            "en": "He moves all around the school. He is always taping things to the notice boards.",
-            "fr": "Il se déplace partout dans l'école. Il colle toujours des choses sur les panneaux d'affichage.",
-            "de": "Er ist überall in der Schule unterwegs. Er klebt ständig etwas an die Schwarzen Bretter."
-        },
         "You put the page away and nod.": {
             "key": "lost-0078",
             "en": "You put the page away and nod.",
             "fr": "Tu ranges la page et hoches la tête.",
             "de": "Du steckst die Seite ein und nickst."
-        },
-        "The shelves are tall, filled with books packed tightly together.": {
-            "key": "lost-0080",
-            "en": "The shelves are tall, filled with books packed tightly together.",
-            "fr": "Les étagères sont hautes, remplies de livres serrés les uns contre les autres.",
-            "de": "Die Regale sind hoch und dicht mit Büchern gefüllt."
-        },
-        "As you search among the books, a heavy dictionary drops to the floor.": {
-            "key": "lost-0081",
-            "en": "As you search among the books, a heavy dictionary drops to the floor.",
-            "fr": "Pendant que tu cherches parmi les livres, un gros dictionnaire tombe par terre.",
-            "de": "Während du zwischen den Büchern suchst, fällt ein schweres Wörterbuch auf den Boden."
-        },
-        "Inside, something flutters out.": {
-            "key": "lost-0082",
-            "en": "Inside, something flutters out.",
-            "fr": "Quelque chose s'en échappe en voletant.",
-            "de": "Etwas flattert heraus."
-        },
-        "It is a page with your handwriting.": {
-            "key": "lost-0324",
-            "en": "It is a page with your handwriting.",
-            "fr": "C'est une page avec ton écriture.",
-            "de": "Es ist eine Seite mit deiner Handschrift."
-        },
-        "Anna picks it up like treasure.": {
-            "key": "lost-0084",
-            "en": "Anna picks it up like treasure.",
-            "fr": "Anna la ramasse comme un trésor.",
-            "de": "Anna hebt sie auf wie einen Schatz."
         },
         "@anna Detective success! Even the dictionary was hiding your homework!": {
             "key": "lost-0325",
@@ -562,35 +322,11 @@
             "fr": "La montrer à la bibliothécaire.",
             "de": "Sie der Bibliothekarin zeigen."
         },
-        "You walk deeper between the shelves.": {
-            "key": "lost-0089",
-            "en": "You walk deeper between the shelves.",
-            "fr": "Tu t'enfonces entre les étagères.",
-            "de": "Du gehst tiefer zwischen die Regale."
-        },
-        "It feels very quiet.": {
-            "key": "lost-0090",
-            "en": "It feels very quiet.",
-            "fr": "Tout est très silencieux.",
-            "de": "Es ist sehr still."
-        },
-        "On one shelf, there is a big book called \"The World of Fruit Stickers\".": {
-            "key": "lost-0327",
-            "en": "On one shelf, there is a big book called \"The World of Fruit Stickers\".",
-            "fr": "Sur une étagère, il y a un gros livre intitulé « Le monde des autocollants de fruits ».",
-            "de": "In einem Regal steht ein dickes Buch mit dem Titel „Die Welt der Obstaufkleber“."
-        },
         "A note inside says: \"Please return to the janitor.\"": {
             "key": "lost-0328",
             "en": "A note inside says: \"Please return to the janitor.\"",
             "fr": "Un mot à l'intérieur dit : « À rendre au concierge, merci. »",
             "de": "Darin liegt ein Zettel: „Bitte an den Hausmeister zurückgeben.“"
-        },
-        "Anna leans in and whispers.": {
-            "key": "lost-0092",
-            "en": "Anna leans in and whispers.",
-            "fr": "Anna se penche et chuchote.",
-            "de": "Anna beugt sich vor und flüstert."
         },
         "@anna The janitor collects stickers? And your notebook has a banana sticker...": {
             "key": "lost-0329",
@@ -616,24 +352,6 @@
             "fr": "Quitter la bibliothèque.",
             "de": "Die Bibliothek verlassen."
         },
-        "The reading tables are covered with notebooks, pens, and half-finished homework.": {
-            "key": "lost-0096",
-            "en": "The reading tables are covered with notebooks, pens, and half-finished homework.",
-            "fr": "Les tables de lecture sont couvertes de cahiers, de stylos et de devoirs à moitié terminés.",
-            "de": "Auf den Lesetischen liegen Hefte, Stifte und halb fertige Hausaufgaben."
-        },
-        "You look under a chair and find a crumpled page from your notebook.": {
-            "key": "lost-0332",
-            "en": "You look under a chair and find a crumpled page from your notebook.",
-            "fr": "Tu regardes sous une chaise et trouves une page froissée de ton cahier.",
-            "de": "Du schaust unter einen Stuhl und findest eine zerknitterte Seite aus deinem Heft."
-        },
-        "Anna groans.": {
-            "key": "lost-0098",
-            "en": "Anna groans.",
-            "fr": "Anna soupire.",
-            "de": "Anna stöhnt."
-        },
         "@anna Your pages are all over the school!": {
             "key": "lost-0333",
             "en": "Your pages are all over the school!",
@@ -645,12 +363,6 @@
             "en": "You fold the page and look toward the exit.",
             "fr": "Tu plies la page et regardes vers la sortie.",
             "de": "Du faltest die Seite und blickst zum Ausgang."
-        },
-        "In the far corner, a classmate pretends to read but keeps watching everyone else.": {
-            "key": "lost-0101",
-            "en": "In the far corner, a classmate pretends to read but keeps watching everyone else.",
-            "fr": "Dans le coin du fond, un camarade fait semblant de lire mais observe tout le monde.",
-            "de": "In der hinteren Ecke tut ein Mitschüler so, als würde er lesen, beobachtet aber alle anderen."
         },
         "@you Hey, did you see a red notebook with a banana sticker?": {
             "key": "lost-0102",
@@ -676,12 +388,6 @@
             "fr": "Allez, dis-nous.",
             "de": "Komm schon. Sag es uns einfach."
         },
-        "The classmate shrugs.": {
-            "key": "lost-0106",
-            "en": "The classmate shrugs.",
-            "fr": "Le camarade hausse les épaules.",
-            "de": "Der Mitschüler zuckt mit den Schultern."
-        },
         "@student3 Fine. I saw the janitor carrying something like that.": {
             "key": "lost-0107",
             "en": "Fine. I saw the janitor carrying something like that.",
@@ -693,12 +399,6 @@
             "en": "He was going to the cafeteria.",
             "fr": "Il allait vers la cantine.",
             "de": "Er ist in Richtung Mensa gegangen."
-        },
-        "Anna raises her eyebrows.": {
-            "key": "lost-0109",
-            "en": "Anna raises her eyebrows.",
-            "fr": "Anna hausse les sourcils.",
-            "de": "Anna zieht die Augenbrauen hoch."
         },
         "@anna The janitor! Interesting...": {
             "key": "lost-0334",
@@ -754,18 +454,6 @@
             "fr": "Mais bon, on mangera plus tard !",
             "de": "Aber gut, wir können später essen!"
         },
-        "You look around.": {
-            "key": "lost-0117",
-            "en": "You look around.",
-            "fr": "Tu regardes autour de toi.",
-            "de": "Du siehst dich um."
-        },
-        "There are many people and many places where a notebook could be hiding.": {
-            "key": "lost-0118",
-            "en": "There are many people and many places where a notebook could be hiding.",
-            "fr": "Il y a beaucoup de monde et beaucoup d'endroits où un cahier pourrait se cacher.",
-            "de": "Hier sind viele Leute und viele Orte, an denen sich ein Heft verstecken könnte."
-        },
         "Search between the tables.": {
             "key": "lost-0119",
             "en": "Search between the tables.",
@@ -784,29 +472,11 @@
             "fr": "Regarder le panneau d'affichage sur le mur.",
             "de": "Das Schwarze Brett an der Wand ansehen."
         },
-        "Talk to the group of gossiping students.": {
-            "key": "lost-0122",
-            "en": "Talk to the group of gossiping students.",
-            "fr": "Parler au groupe d'élèves qui bavardent.",
-            "de": "Mit der Gruppe tratschender Schüler sprechen."
-        },
         "You move between the tables, careful not to trip over bags.": {
             "key": "lost-0123",
             "en": "You move between the tables, careful not to trip over bags.",
             "fr": "Tu te faufiles entre les tables, en faisant attention à ne pas trébucher sur les sacs.",
             "de": "Du gehst zwischen den Tischen hindurch und passt auf, nicht über Taschen zu stolpern."
-        },
-        "Suddenly... orange juice spills across the floor!": {
-            "key": "lost-0124",
-            "en": "Suddenly... orange juice spills across the floor!",
-            "fr": "Soudain... du jus d'orange se renverse sur le sol !",
-            "de": "Plötzlich... ergießt sich Orangensaft über den Boden!"
-        },
-        "A student bumps into you, tray shaking.": {
-            "key": "lost-0125",
-            "en": "A student bumps into you, tray shaking.",
-            "fr": "Un élève te bouscule, son plateau tremble.",
-            "de": "Ein Schüler stößt mit dir zusammen, sein Tablett wackelt."
         },
         "@student1 Oh no! Sorry!": {
             "key": "lost-0126",
@@ -814,35 +484,11 @@
             "fr": "Oh non ! Désolé !",
             "de": "Oh nein! Entschuldigung!"
         },
-        "Anna laughs as she helps you up.": {
-            "key": "lost-0127",
-            "en": "Anna laughs as she helps you up.",
-            "fr": "Anna rit en t'aidant à te relever.",
-            "de": "Anna lacht und hilft dir auf."
-        },
         "@anna Detective down! But wait, what is that on your shoe?": {
             "key": "lost-0128",
             "en": "Detective down! But wait, what is that on your shoe?",
             "fr": "Détective à terre ! Mais attends, qu'est-ce que c'est sur ta chaussure ?",
             "de": "Detektiv am Boden! Aber warte, was klebt da an deinem Schuh?"
-        },
-        "You peel it off.": {
-            "key": "lost-0129",
-            "en": "You peel it off.",
-            "fr": "Tu le décolles.",
-            "de": "Du ziehst es ab."
-        },
-        "It is a juice-stained page from your notebook.": {
-            "key": "lost-0337",
-            "en": "It is a juice-stained page from your notebook.",
-            "fr": "C'est une page de ton cahier tachée de jus.",
-            "de": "Es ist eine Seite aus deinem Heft, voller Saftflecken."
-        },
-        "@anna Gross but useful. Evidence found!": {
-            "key": "lost-0131",
-            "en": "Gross but useful. Evidence found!",
-            "fr": "Dégoûtant, mais utile. Preuve trouvée !",
-            "de": "Eklig, aber nützlich. Beweis gefunden!"
         },
         "Keep searching around the tables.": {
             "key": "lost-0132",
@@ -868,35 +514,11 @@
             "fr": "Tu cherches un cahier rouge ? Je l'ai.",
             "de": "Suchst du ein rotes Heft? Ich habe es."
         },
-        "He hands you a notebook.": {
-            "key": "lost-0136",
-            "en": "He hands you a notebook.",
-            "fr": "Il te tend un cahier.",
-            "de": "Er reicht dir ein Heft."
-        },
-        "You open it quickly, but it is full of banana superheroes.": {
-            "key": "lost-0340",
-            "en": "You open it quickly, but it is full of banana superheroes.",
-            "fr": "Tu l'ouvres vite, mais il est rempli de bananes super-héros.",
-            "de": "Du schlägst es schnell auf, aber es ist voller Bananen-Superhelden."
-        },
         "Anna laughs out loud.": {
             "key": "lost-0138",
             "en": "Anna laughs out loud.",
             "fr": "Anna éclate de rire.",
             "de": "Anna lacht laut los."
-        },
-        "@anna Banana superheroes?": {
-            "key": "lost-0341",
-            "en": "Banana superheroes?",
-            "fr": "Des bananes super-héros ?",
-            "de": "Bananen-Superhelden?"
-        },
-        "@anna This school really loves bananas!": {
-            "key": "lost-0140",
-            "en": "This school really loves bananas!",
-            "fr": "Cette école adore vraiment les bananes !",
-            "de": "Diese Schule liebt wirklich Bananen!"
         },
         "You sigh and hand it back.": {
             "key": "lost-0141",
@@ -910,23 +532,11 @@
             "fr": "Désolé, c'était trop tentant.",
             "de": "Sorry, ich konnte nicht widerstehen."
         },
-        "Anna looks around the busy room.": {
-            "key": "lost-0143",
-            "en": "Anna looks around the busy room.",
-            "fr": "Anna regarde autour d'elle dans la salle animée.",
-            "de": "Anna sieht sich in dem vollen Raum um."
-        },
         "@anna Okay, detective. We found a page, we got tricked, and I am still hungry. What now?": {
             "key": "lost-0144",
             "en": "Okay, detective. We found a page, we got tricked, and I am still hungry. What now?",
             "fr": "Bon, détective. On a trouvé une page, on s'est fait avoir, et j'ai toujours faim. On fait quoi maintenant ?",
             "de": "Okay, Detektiv. Wir haben eine Seite gefunden, wir wurden reingelegt, und ich habe immer noch Hunger. Was jetzt?"
-        },
-        "Talk to the gossiping students.": {
-            "key": "lost-0145",
-            "en": "Talk to the gossiping students.",
-            "fr": "Parler aux élèves qui bavardent.",
-            "de": "Mit den tratschenden Schülern sprechen."
         },
         "Leave for the hallway.": {
             "key": "lost-0146",
@@ -939,12 +549,6 @@
             "en": "You peek through the swinging doors into the kitchen.",
             "fr": "Tu jettes un œil dans la cuisine par les portes battantes.",
             "de": "Du schaust durch die Schwingtür in die Küche."
-        },
-        "A cook stirs a big pot of soup, steam covering his glasses.": {
-            "key": "lost-0148",
-            "en": "A cook stirs a big pot of soup, steam covering his glasses.",
-            "fr": "Un cuisinier remue une grande marmite de soupe, ses lunettes couvertes de buée.",
-            "de": "Ein Koch rührt in einem großen Suppentopf, seine Brille ist vom Dampf beschlagen."
         },
         "@cook Students again? This is a kitchen, not a playground!": {
             "key": "lost-0149",
@@ -982,18 +586,6 @@
             "fr": "Oui, le concierge l'a fait tomber ici tout à l'heure. Des pages partout !",
             "de": "Ja, der Hausmeister hat es vorhin hier fallen lassen. Überall Seiten!"
         },
-        "He points to the corner, where a page lies under a box.": {
-            "key": "lost-0155",
-            "en": "He points to the corner, where a page lies under a box.",
-            "fr": "Il montre le coin, où une page traîne sous une boîte.",
-            "de": "Er zeigt in die Ecke, wo eine Seite unter einer Kiste liegt."
-        },
-        "You grab it quickly.": {
-            "key": "lost-0156",
-            "en": "You grab it quickly.",
-            "fr": "Tu l'attrapes vite.",
-            "de": "Du schnappst sie dir schnell."
-        },
         "Anna waves it like a trophy.": {
             "key": "lost-0157",
             "en": "Anna waves it like a trophy.",
@@ -1005,12 +597,6 @@
             "en": "Case progress! We are getting close.",
             "fr": "L'enquête avance ! On se rapproche.",
             "de": "Der Fall kommt voran! Wir sind nah dran."
-        },
-        "The cook shakes his ladle.": {
-            "key": "lost-0159",
-            "en": "The cook shakes his ladle.",
-            "fr": "Le cuisinier agite sa louche.",
-            "de": "Der Koch schüttelt seine Kelle."
         },
         "@cook Tell that janitor to keep his things out of my kitchen, or next time it goes in the soup!": {
             "key": "lost-0160",
@@ -1048,24 +634,6 @@
             "fr": "Il est bizarre. Il lit toujours à voix basse, tout seul.",
             "de": "Komischer Typ. Er liest immer leise vor sich hin."
         },
-        "Anna leans close and whispers.": {
-            "key": "lost-0344",
-            "en": "Anna leans close and whispers.",
-            "fr": "Anna se penche vers toi et chuchote.",
-            "de": "Anna beugt sich zu dir und flüstert."
-        },
-        "@anna Then it is clear. The janitor is our Banana Sticker Thief.": {
-            "key": "lost-0167",
-            "en": "Then it is clear. The janitor is our Banana Sticker Thief.",
-            "fr": "Alors c'est clair. Le concierge est notre Voleur d'autocollants.",
-            "de": "Dann ist es klar. Der Hausmeister ist unser Bananenaufkleber-Dieb."
-        },
-        "You stop at the cafeteria notice board.": {
-            "key": "lost-0168",
-            "en": "You stop at the cafeteria notice board.",
-            "fr": "Tu t'arrêtes devant le panneau d'affichage de la cantine.",
-            "de": "Du bleibst am Schwarzen Brett der Mensa stehen."
-        },
         "Posters cover the wall: sports tryouts, art club, and a \"Lost Sock\" sign.": {
             "key": "lost-0345",
             "en": "Posters cover the wall: sports tryouts, art club, and a \"Lost Sock\" sign.",
@@ -1084,35 +652,11 @@
             "fr": "Attends, qu'est-ce qu'il y a derrière ce papier ?",
             "de": "Warte, was ist das hinter dem Papier?"
         },
-        "You lift a flyer and find another notebook page.": {
-            "key": "lost-0346",
-            "en": "You lift a flyer and find another notebook page.",
-            "fr": "Tu soulèves un prospectus et trouves une autre page de cahier.",
-            "de": "Du hebst einen Zettel hoch und findest noch eine Heftseite."
-        },
-        "There is a note on it: \"Found in the cafeteria. The janitor.\"": {
-            "key": "lost-0347",
-            "en": "There is a note on it: \"Found in the cafeteria. The janitor.\"",
-            "fr": "Un mot est écrit dessus : « Trouvé à la cantine. Le concierge. »",
-            "de": "Darauf steht: „In der Mensa gefunden. Der Hausmeister.“"
-        },
         "@anna The janitor puts everything he finds on the notice boards!": {
             "key": "lost-0348",
             "en": "The janitor puts everything he finds on the notice boards!",
             "fr": "Le concierge affiche tout ce qu'il trouve sur les panneaux !",
             "de": "Der Hausmeister hängt alles, was er findet, ans Schwarze Brett!"
-        },
-        "The hallway is full of sound: lockers closing, shoes squeaking, voices echoing.": {
-            "key": "lost-0349",
-            "en": "The hallway is full of sound: lockers closing, shoes squeaking, voices echoing.",
-            "fr": "Le couloir est plein de bruit : des casiers qui claquent, des chaussures qui crissent, des voix qui résonnent.",
-            "de": "Im Flur ist es laut: Spinde schlagen zu, Schuhe quietschen, Stimmen hallen."
-        },
-        "Students hurry past in both directions.": {
-            "key": "lost-0175",
-            "en": "Students hurry past in both directions.",
-            "fr": "Des élèves passent en vitesse dans les deux sens.",
-            "de": "Schüler eilen in beide Richtungen vorbei."
         },
         "Anna nudges you.": {
             "key": "lost-0176",
@@ -1168,48 +712,6 @@
             "fr": "Aller au local du concierge.",
             "de": "Zum Raum des Hausmeisters gehen."
         },
-        "You listen to two older students by the lockers.": {
-            "key": "lost-0182",
-            "en": "You listen to two older students by the lockers.",
-            "fr": "Tu écoutes deux élèves plus âgés près des casiers.",
-            "de": "Du hörst zwei älteren Schülern an den Spinden zu."
-        },
-        "@student1 That janitor is strange. He collects banana stickers like treasure.": {
-            "key": "lost-0183",
-            "en": "That janitor is strange. He collects banana stickers like treasure.",
-            "fr": "Ce concierge est bizarre. Il collectionne les autocollants de banane comme un trésor.",
-            "de": "Der Hausmeister ist seltsam. Er sammelt Bananenaufkleber wie einen Schatz."
-        },
-        "@student2 Yes, and I saw him with a red notebook. I do not think it was his.": {
-            "key": "lost-0184",
-            "en": "Yes, and I saw him with a red notebook. I do not think it was his.",
-            "fr": "Oui, et je l'ai vu avec un cahier rouge. Je ne crois pas que c'était le sien.",
-            "de": "Ja, und ich habe ihn mit einem roten Heft gesehen. Ich glaube nicht, dass es seins war."
-        },
-        "They both laugh softly.": {
-            "key": "lost-0185",
-            "en": "They both laugh softly.",
-            "fr": "Ils rient tous les deux doucement.",
-            "de": "Beide lachen leise."
-        },
-        "@anna More clues. The Banana Sticker Thief strikes again.": {
-            "key": "lost-0187",
-            "en": "More clues. The Banana Sticker Thief strikes again.",
-            "fr": "Encore des indices. Le Voleur d'autocollants a encore frappé.",
-            "de": "Noch mehr Hinweise. Der Bananenaufkleber-Dieb schlägt wieder zu."
-        },
-        "You grin and move on.": {
-            "key": "lost-0188",
-            "en": "You grin and move on.",
-            "fr": "Tu souris et tu continues.",
-            "de": "Du grinst und gehst weiter."
-        },
-        "As you walk down the hall, a teacher carrying papers stops you.": {
-            "key": "lost-0189",
-            "en": "As you walk down the hall, a teacher carrying papers stops you.",
-            "fr": "Alors que tu avances dans le couloir, un professeur chargé de papiers t'arrête.",
-            "de": "Als du den Flur entlanggehst, hält dich ein Lehrer mit einem Stapel Papiere an."
-        },
         "@teacher Where are you two going in such a hurry?": {
             "key": "lost-0357",
             "en": "Where are you two going in such a hurry?",
@@ -1240,18 +742,6 @@
             "fr": "Le professeur lève un sourcil.",
             "de": "Der Lehrer zieht eine Augenbraue hoch."
         },
-        "@teacher Well, the janitor gave me this page this morning. Maybe it is yours.": {
-            "key": "lost-0358",
-            "en": "Well, the janitor gave me this page this morning. Maybe it is yours.",
-            "fr": "Eh bien, le concierge m'a donné cette page ce matin. Elle est peut-être à vous.",
-            "de": "Nun, der Hausmeister hat mir heute Morgen diese Seite gegeben. Vielleicht gehört sie euch."
-        },
-        "He hands you a notebook page.": {
-            "key": "lost-0196",
-            "en": "He hands you a notebook page.",
-            "fr": "Il te tend une page de cahier.",
-            "de": "Er reicht dir eine Heftseite."
-        },
         "Anna bows like she is in a play.": {
             "key": "lost-0197",
             "en": "Anna bows like she is in a play.",
@@ -1276,12 +766,6 @@
             "fr": "Tu t'arrêtes devant le panneau d'affichage du couloir.",
             "de": "Du bleibst am Schwarzen Brett im Flur stehen."
         },
-        "Posters for the school play and chess club move slightly in the breeze.": {
-            "key": "lost-0201",
-            "en": "Posters for the school play and chess club move slightly in the breeze.",
-            "fr": "Les affiches pour la pièce de théâtre de l'école et le club d'échecs bougent légèrement dans le courant d'air.",
-            "de": "Plakate für das Schultheater und den Schachclub bewegen sich leicht im Luftzug."
-        },
         "Anna points at a page under a flyer.": {
             "key": "lost-0360",
             "en": "Anna points at a page under a flyer.",
@@ -1300,53 +784,11 @@
             "fr": "Tu soulèves le prospectus. C'est une page de ton cahier.",
             "de": "Du hebst den Zettel hoch. Es ist eine Seite aus deinem Heft."
         },
-        "There is a note on it: \"Found in the hallway. The janitor.\"": {
-            "key": "lost-0363",
-            "en": "There is a note on it: \"Found in the hallway. The janitor.\"",
-            "fr": "Un mot est écrit dessus : « Trouvé dans le couloir. Le concierge. »",
-            "de": "Darauf steht: „Im Flur gefunden. Der Hausmeister.“"
-        },
         "You reach the janitor's room. The door is half open.": {
             "key": "lost-0364",
             "en": "You reach the janitor's room. The door is half open.",
             "fr": "Tu arrives au local du concierge. La porte est entrouverte.",
             "de": "Du erreichst den Raum des Hausmeisters. Die Tür steht halb offen."
-        },
-        "The room smells like soap and old wood.": {
-            "key": "lost-0207",
-            "en": "The room smells like soap and old wood.",
-            "fr": "La pièce sent le savon et le vieux bois.",
-            "de": "Der Raum riecht nach Seife und altem Holz."
-        },
-        "The wall is covered with fruit stickers.": {
-            "key": "lost-0365",
-            "en": "The wall is covered with fruit stickers.",
-            "fr": "Le mur est couvert d'autocollants de fruits.",
-            "de": "Die Wand ist voller Obstaufkleber."
-        },
-        "Your red notebook is on the desk.": {
-            "key": "lost-0208",
-            "en": "Your red notebook is on the desk.",
-            "fr": "Ton cahier rouge est sur le bureau.",
-            "de": "Dein rotes Heft liegt auf dem Schreibtisch."
-        },
-        "The banana sticker on it shines under a blinking light.": {
-            "key": "lost-0209",
-            "en": "The banana sticker on it shines under a blinking light.",
-            "fr": "L'autocollant de banane brille sous une lumière qui clignote.",
-            "de": "Der Bananenaufkleber darauf glänzt unter einer flackernden Lampe."
-        },
-        "Loose papers are piled up nearby.": {
-            "key": "lost-0366",
-            "en": "Loose papers are piled up nearby.",
-            "fr": "Des feuilles volantes sont empilées à côté.",
-            "de": "Daneben liegt ein Stapel loser Blätter."
-        },
-        "The janitor notices you.": {
-            "key": "lost-0212",
-            "en": "The janitor notices you.",
-            "fr": "Le concierge te remarque.",
-            "de": "Der Hausmeister bemerkt dich."
         },
         "@janitor What are you kids doing here? This is no place for students.": {
             "key": "lost-0213",
@@ -1354,23 +796,11 @@
             "fr": "Qu'est-ce que vous faites ici, les enfants ? Ce n'est pas un endroit pour les élèves.",
             "de": "Was macht ihr Kinder denn hier? Das ist kein Ort für Schüler."
         },
-        "Anna points straight at the notebook.": {
-            "key": "lost-0214",
-            "en": "Anna points straight at the notebook.",
-            "fr": "Anna montre directement le cahier du doigt.",
-            "de": "Anna zeigt direkt auf das Heft."
-        },
         "@anna That notebook is ours! Why do you have it?": {
             "key": "lost-0215",
             "en": "That notebook is ours! Why do you have it?",
             "fr": "Ce cahier est à nous ! Pourquoi est-ce que vous l'avez ?",
             "de": "Das Heft gehört uns! Warum haben Sie es?"
-        },
-        "The janitor frowns, leaning back in his chair.": {
-            "key": "lost-0216",
-            "en": "The janitor frowns, leaning back in his chair.",
-            "fr": "Le concierge fronce les sourcils et se renverse sur sa chaise.",
-            "de": "Der Hausmeister runzelt die Stirn und lehnt sich in seinem Stuhl zurück."
         },
         "@janitor Calm down. I was keeping it safe. That is all.": {
             "key": "lost-0367",
@@ -1396,12 +826,6 @@
             "fr": "Proposer un échange.",
             "de": "Einen Tausch anbieten."
         },
-        "You cross your arms and glare.": {
-            "key": "lost-0221",
-            "en": "You cross your arms and glare.",
-            "fr": "Tu croises les bras et lui lances un regard noir.",
-            "de": "Du verschränkst die Arme und starrst ihn böse an."
-        },
         "@you You took my notebook!": {
             "key": "lost-0368",
             "en": "You took my notebook!",
@@ -1413,24 +837,6 @@
             "en": "The janitor closes the notebook and stands up.",
             "fr": "Le concierge ferme le cahier et se lève.",
             "de": "Der Hausmeister klappt das Heft zu und steht auf."
-        },
-        "@janitor Took it? No.": {
-            "key": "lost-0369",
-            "en": "Took it? No.",
-            "fr": "Pris ? Non.",
-            "de": "Genommen? Nein."
-        },
-        "@janitor It was falling apart.": {
-            "key": "lost-0225",
-            "en": "It was falling apart.",
-            "fr": "Il tombait en morceaux.",
-            "de": "Es ist auseinandergefallen."
-        },
-        "@janitor Pages were dropping everywhere.": {
-            "key": "lost-0226",
-            "en": "Pages were dropping everywhere.",
-            "fr": "Des pages tombaient partout.",
-            "de": "Überall sind Seiten herausgefallen."
         },
         "@janitor I was only trying to protect it.": {
             "key": "lost-0227",
@@ -1450,30 +856,6 @@
             "fr": "Et tous ces autocollants, alors ?",
             "de": "Und was ist mit all diesen Aufklebern?"
         },
-        "The janitor sighs, shoulders slumping.": {
-            "key": "lost-0231",
-            "en": "The janitor sighs, shoulders slumping.",
-            "fr": "Le concierge soupire, les épaules basses.",
-            "de": "Der Hausmeister seufzt und lässt die Schultern hängen."
-        },
-        "@janitor They are not just stickers. They are part of my collection.": {
-            "key": "lost-0232",
-            "en": "They are not just stickers. They are part of my collection.",
-            "fr": "Ce ne sont pas juste des autocollants. Ils font partie de ma collection.",
-            "de": "Das sind nicht einfach Aufkleber. Sie gehören zu meiner Sammlung."
-        },
-        "@janitor I like things simple, bright, and cheerful.": {
-            "key": "lost-0233",
-            "en": "I like things simple, bright, and cheerful.",
-            "fr": "J'aime les choses simples, colorées et joyeuses.",
-            "de": "Ich mag Dinge, die einfach, bunt und fröhlich sind."
-        },
-        "@janitor They help me when the work is heavy.": {
-            "key": "lost-0234",
-            "en": "They help me when the work is heavy.",
-            "fr": "Ils m'aident quand le travail est dur.",
-            "de": "Sie helfen mir, wenn die Arbeit schwer ist."
-        },
         "Anna's frown softens a little, but she whispers:": {
             "key": "lost-0235",
             "en": "Anna's frown softens a little, but she whispers:",
@@ -1492,36 +874,6 @@
             "fr": "Tu avances prudemment.",
             "de": "Du trittst vorsichtig vor."
         },
-        "@you Please, sir. That notebook belongs to me.": {
-            "key": "lost-0238",
-            "en": "Please, sir. That notebook belongs to me.",
-            "fr": "S'il vous plaît, monsieur. Ce cahier m'appartient.",
-            "de": "Bitte, das Heft gehört mir."
-        },
-        "@you Could we have it back?": {
-            "key": "lost-0239",
-            "en": "Could we have it back?",
-            "fr": "Est-ce qu'on pourrait le récupérer ?",
-            "de": "Könnten wir es zurückhaben?"
-        },
-        "The janitor hesitates, tapping the cover.": {
-            "key": "lost-0240",
-            "en": "The janitor hesitates, tapping the cover.",
-            "fr": "Le concierge hésite en tapotant la couverture.",
-            "de": "Der Hausmeister zögert und tippt auf den Umschlag."
-        },
-        "@janitor It has been lying around the school all day.": {
-            "key": "lost-0241",
-            "en": "It has been lying around the school all day.",
-            "fr": "Il traînait dans l'école depuis ce matin.",
-            "de": "Es lag den ganzen Tag in der Schule herum."
-        },
-        "@janitor I just wanted to keep it safe.": {
-            "key": "lost-0242",
-            "en": "I just wanted to keep it safe.",
-            "fr": "Je voulais simplement le mettre en sécurité.",
-            "de": "Ich wollte es nur sicher aufbewahren."
-        },
         "He slowly slides it toward you.": {
             "key": "lost-0243",
             "en": "He slowly slides it toward you.",
@@ -1533,12 +885,6 @@
             "en": "But do not laugh at my stickers. They matter to me.",
             "fr": "Mais ne vous moquez pas de mes autocollants. Ils comptent pour moi.",
             "de": "Aber lacht nicht über meine Aufkleber. Sie sind mir wichtig."
-        },
-        "Anna nods gently.": {
-            "key": "lost-0245",
-            "en": "Anna nods gently.",
-            "fr": "Anna hoche doucement la tête.",
-            "de": "Anna nickt sanft."
         },
         "@anna We will not laugh. But we searched the whole school for it!": {
             "key": "lost-0372",
@@ -1552,29 +898,11 @@
             "fr": "Le concierge soupire.",
             "de": "Der Hausmeister seufzt."
         },
-        "You dig into your pocket and pull out a shiny pen.": {
-            "key": "lost-0248",
-            "en": "You dig into your pocket and pull out a shiny pen.",
-            "fr": "Tu fouilles dans ta poche et en sors un stylo brillant.",
-            "de": "Du kramst in deiner Tasche und ziehst einen glänzenden Stift heraus."
-        },
         "@you What if we trade? This pen for the notebook.": {
             "key": "lost-0249",
             "en": "What if we trade? This pen for the notebook.",
             "fr": "Et si on faisait un échange ? Ce stylo contre le cahier.",
             "de": "Wie wäre es mit einem Tausch? Dieser Stift gegen das Heft."
-        },
-        "The janitor chuckles, the lines on his face easing.": {
-            "key": "lost-0250",
-            "en": "The janitor chuckles, the lines on his face easing.",
-            "fr": "Le concierge rit doucement, et son visage se détend.",
-            "de": "Der Hausmeister lacht leise, und sein Gesicht entspannt sich."
-        },
-        "@janitor Kids these days... always bargaining.": {
-            "key": "lost-0251",
-            "en": "Kids these days... always bargaining.",
-            "fr": "Les enfants d'aujourd'hui... toujours en train de marchander.",
-            "de": "Die Kinder heutzutage... immer am Verhandeln."
         },
         "@janitor Fine. Take the notebook. But the stickers stay with me.": {
             "key": "lost-0252",
@@ -1588,29 +916,11 @@
             "fr": "Anna esquisse un sourire en coin.",
             "de": "Anna grinst schief."
         },
-        "@anna Detective business expense: one pen down, one notebook recovered.": {
-            "key": "lost-0254",
-            "en": "Detective business expense: one pen down, one notebook recovered.",
-            "fr": "Frais professionnels de détective : un stylo en moins, un cahier récupéré.",
-            "de": "Detektiv-Spesen: ein Stift weniger, ein Heft zurück."
-        },
-        "The janitor rubs his forehead and sits back down.": {
-            "key": "lost-0255",
-            "en": "The janitor rubs his forehead and sits back down.",
-            "fr": "Le concierge se frotte le front et se rassoit.",
-            "de": "Der Hausmeister reibt sich die Stirn und setzt sich wieder."
-        },
         "@janitor I was not trying to steal it.": {
             "key": "lost-0373",
             "en": "I was not trying to steal it.",
             "fr": "Je ne voulais pas le voler.",
             "de": "Ich wollte es nicht stehlen."
-        },
-        "@janitor I found it this morning, and I wanted to read it a little.": {
-            "key": "lost-0374",
-            "en": "I found it this morning, and I wanted to read it a little.",
-            "fr": "Je l'ai trouvé ce matin, et je voulais le lire un peu.",
-            "de": "Ich habe es heute Morgen gefunden und wollte ein bisschen darin lesen."
         },
         "@janitor I practice my reading with the sentences in your notebook.": {
             "key": "lost-0375",
@@ -1618,71 +928,17 @@
             "fr": "Je m'entraîne à lire avec les phrases de ton cahier.",
             "de": "Ich übe das Lesen mit den Sätzen in deinem Heft."
         },
-        "@janitor My job does not give me time for classes.": {
-            "key": "lost-0259",
-            "en": "My job does not give me time for classes.",
-            "fr": "Mon travail ne me laisse pas le temps d'aller en cours.",
-            "de": "Meine Arbeit lässt mir keine Zeit für Kurse."
-        },
-        "@janitor But reading a little helps.": {
-            "key": "lost-0260",
-            "en": "But reading a little helps.",
-            "fr": "Mais lire un peu, ça m'aide.",
-            "de": "Aber ein bisschen lesen hilft."
-        },
-        "Anna tilts her head, suddenly softer.": {
-            "key": "lost-0261",
-            "en": "Anna tilts her head, suddenly softer.",
-            "fr": "Anna penche la tête, soudain plus douce.",
-            "de": "Anna legt den Kopf schief, plötzlich ganz sanft."
-        },
-        "@anna So you are like a secret student too?": {
-            "key": "lost-0262",
-            "en": "So you are like a secret student too?",
-            "fr": "Alors vous êtes un élève secret, vous aussi ?",
-            "de": "Dann sind Sie auch so etwas wie ein heimlicher Schüler?"
-        },
         "The janitor nods, embarrassed.": {
             "key": "lost-0263",
             "en": "The janitor nods, embarrassed.",
             "fr": "Le concierge hoche la tête, gêné.",
             "de": "Der Hausmeister nickt verlegen."
         },
-        "@janitor Maybe.": {
-            "key": "lost-0264",
-            "en": "Maybe.",
-            "fr": "Peut-être.",
-            "de": "Vielleicht."
-        },
-        "@janitor But I should not have kept it.": {
-            "key": "lost-0376",
-            "en": "But I should not have kept it.",
-            "fr": "Mais je n'aurais pas dû le garder.",
-            "de": "Aber ich hätte es nicht behalten sollen."
-        },
         "@janitor I just did not want anyone to laugh at me.": {
             "key": "lost-0266",
             "en": "I just did not want anyone to laugh at me.",
             "fr": "Je ne voulais simplement pas qu'on se moque de moi.",
             "de": "Ich wollte nur nicht, dass jemand über mich lacht."
-        },
-        "@janitor And I do not have every page.": {
-            "key": "lost-0267",
-            "en": "And I do not have every page.",
-            "fr": "Et je n'ai pas toutes les pages.",
-            "de": "Und ich habe nicht alle Seiten."
-        },
-        "@janitor Some pages fell out in other places before I found the notebook.": {
-            "key": "lost-0377",
-            "en": "Some pages fell out in other places before I found the notebook.",
-            "fr": "Certaines pages sont tombées ailleurs avant que je trouve le cahier.",
-            "de": "Einige Seiten sind woanders herausgefallen, bevor ich das Heft gefunden habe."
-        },
-        "You glance at Anna, then back at him.": {
-            "key": "lost-0269",
-            "en": "You glance at Anna, then back at him.",
-            "fr": "Tu jettes un coup d'œil à Anna, puis tu le regardes à nouveau.",
-            "de": "Du wirfst Anna einen Blick zu und siehst dann wieder ihn an."
         },
         "@you We are not laughing. But this notebook is important.": {
             "key": "lost-0270",
@@ -1695,36 +951,6 @@
             "en": "I need it.",
             "fr": "J'en ai besoin.",
             "de": "Ich brauche es."
-        },
-        "The janitor slowly pushes the stack of loose pages toward you.": {
-            "key": "lost-0272",
-            "en": "The janitor slowly pushes the stack of loose pages toward you.",
-            "fr": "Le concierge pousse lentement la pile de feuilles volantes vers toi.",
-            "de": "Der Hausmeister schiebt dir langsam den Stapel loser Seiten zu."
-        },
-        "@janitor Take them. You worked hard to gather the rest.": {
-            "key": "lost-0273",
-            "en": "Take them. You worked hard to gather the rest.",
-            "fr": "Prenez-les. Vous avez travaillé dur pour retrouver le reste.",
-            "de": "Nehmt sie. Ihr habt hart gearbeitet, um den Rest zu finden."
-        },
-        "@janitor You deserve it.": {
-            "key": "lost-0274",
-            "en": "You deserve it.",
-            "fr": "Vous l'avez bien mérité.",
-            "de": "Das habt ihr euch verdient."
-        },
-        "Anna gathers the pages with a triumphant grin.": {
-            "key": "lost-0275",
-            "en": "Anna gathers the pages with a triumphant grin.",
-            "fr": "Anna rassemble les pages avec un sourire triomphant.",
-            "de": "Anna sammelt die Seiten mit einem triumphierenden Grinsen ein."
-        },
-        "@anna Detective case nearly solved! Time to count the evidence.": {
-            "key": "lost-0276",
-            "en": "Detective case nearly solved! Time to count the evidence.",
-            "fr": "Affaire presque résolue ! C'est l'heure de compter les preuves.",
-            "de": "Der Fall ist fast gelöst! Zeit, die Beweise zu zählen."
         },
         "The janitor chuckles quietly.": {
             "key": "lost-0277",
@@ -1750,89 +976,17 @@
             "fr": "Vérifier d'abord la cour de récréation.",
             "de": "Zuerst den Schulhof absuchen."
         },
-        "On your way back from the janitor's room, Anna pulls your sleeve.": {
-            "key": "lost-0378",
-            "en": "On your way back from the janitor's room, Anna pulls your sleeve.",
-            "fr": "En revenant du local du concierge, Anna te tire par la manche.",
-            "de": "Auf dem Rückweg vom Raum des Hausmeisters zupft Anna dich am Ärmel."
-        },
-        "@anna Wait, detective! Before we go to class, what if the trail continues outside?": {
-            "key": "lost-0379",
-            "en": "Wait, detective! Before we go to class, what if the trail continues outside?",
-            "fr": "Attends, détective ! Avant d'aller en classe... et si la piste continuait dehors ?",
-            "de": "Warte, Detektiv! Bevor wir in die Klasse gehen: Was, wenn die Spur draußen weitergeht?"
-        },
         "@anna A true investigator checks everywhere.": {
             "key": "lost-0283",
             "en": "A true investigator checks everywhere.",
             "fr": "Un vrai enquêteur vérifie partout.",
             "de": "Ein echter Ermittler sucht überall."
         },
-        "You hesitate, but curiosity wins.": {
-            "key": "lost-0284",
-            "en": "You hesitate, but curiosity wins.",
-            "fr": "Tu hésites, mais la curiosité l'emporte.",
-            "de": "Du zögerst, aber die Neugier siegt."
-        },
-        "Together, you step into the schoolyard.": {
-            "key": "lost-0285",
-            "en": "Together, you step into the schoolyard.",
-            "fr": "Ensemble, vous sortez dans la cour de récréation.",
-            "de": "Zusammen geht ihr auf den Schulhof."
-        },
-        "The fresh air smells of grass and chalk dust.": {
-            "key": "lost-0286",
-            "en": "The fresh air smells of grass and chalk dust.",
-            "fr": "L'air frais sent l'herbe et la poussière de craie.",
-            "de": "Die frische Luft riecht nach Gras und Kreidestaub."
-        },
-        "A soccer ball rolls past, followed by kids chasing it.": {
-            "key": "lost-0287",
-            "en": "A soccer ball rolls past, followed by kids chasing it.",
-            "fr": "Un ballon de foot passe en roulant, suivi d'enfants qui lui courent après.",
-            "de": "Ein Fußball rollt vorbei, gefolgt von Kindern, die ihm hinterherjagen."
-        },
-        "Near the fence, you spot something moving in the wind.": {
-            "key": "lost-0380",
-            "en": "Near the fence, you spot something moving in the wind.",
-            "fr": "Près de la clôture, tu aperçois quelque chose qui bouge dans le vent.",
-            "de": "Am Zaun entdeckst du etwas, das sich im Wind bewegt."
-        },
         "@anna Could it be... another page?": {
             "key": "lost-0289",
             "en": "Could it be... another page?",
             "fr": "Est-ce que ce serait... une autre page ?",
             "de": "Könnte das... noch eine Seite sein?"
-        },
-        "You rush over and pull a notebook page off the fence.": {
-            "key": "lost-0381",
-            "en": "You rush over and pull a notebook page off the fence.",
-            "fr": "Tu te précipites et décroches une page de cahier de la clôture.",
-            "de": "Du läufst hin und ziehst eine Heftseite vom Zaun."
-        },
-        "The wind carried it all the way out here!": {
-            "key": "lost-0382",
-            "en": "The wind carried it all the way out here!",
-            "fr": "Le vent l'a emportée jusqu'ici !",
-            "de": "Der Wind hat sie bis hierher getragen!"
-        },
-        "@anna The final clue! Case closed with style.": {
-            "key": "lost-0383",
-            "en": "The final clue! Case closed with style.",
-            "fr": "Le dernier indice ! Affaire classée avec style.",
-            "de": "Der letzte Hinweis! Fall mit Stil gelöst."
-        },
-        "With a satisfied smile, you and Anna head back inside as the bell rings.": {
-            "key": "lost-0293",
-            "en": "With a satisfied smile, you and Anna head back inside as the bell rings.",
-            "fr": "Avec un sourire satisfait, Anna et toi rentrez au moment où la sonnerie retentit.",
-            "de": "Zufrieden lächelnd gehen du und Anna wieder hinein, als es klingelt."
-        },
-        "You finally have your notebook. The bell rings through the halls.": {
-            "key": "lost-0384",
-            "en": "You finally have your notebook. The bell rings through the halls.",
-            "fr": "Tu as enfin ton cahier. La sonnerie retentit dans les couloirs.",
-            "de": "Endlich hast du dein Heft. Die Schulglocke klingelt durch die Flure."
         },
         "Anna leans close, eyes sparkling.": {
             "key": "lost-0295",
@@ -1858,35 +1012,11 @@
             "fr": "Tes devoirs n'y sont pas.",
             "de": "Deine Hausaufgaben sind nicht dabei."
         },
-        "@anna Oh no! Well, at least we are on time for class.": {
-            "key": "lost-0387",
-            "en": "Oh no! Well, at least we are on time for class.",
-            "fr": "Oh non ! Bon, au moins, on est à l'heure pour le cours.",
-            "de": "Oh nein! Na ja, wenigstens kommen wir pünktlich zum Unterricht."
-        },
         "@you Next time, I will keep my notebook in my bag!": {
             "key": "lost-0388",
             "en": "Next time, I will keep my notebook in my bag!",
             "fr": "La prochaine fois, je garderai mon cahier dans mon sac !",
             "de": "Nächstes Mal lasse ich mein Heft in der Tasche!"
-        },
-        "You notice gaps where pages should be.": {
-            "key": "lost-0304",
-            "en": "You notice gaps where pages should be.",
-            "fr": "Tu remarques des trous là où il devrait y avoir des pages.",
-            "de": "Du bemerkst Lücken, wo eigentlich Seiten sein sollten."
-        },
-        "@anna Some pages are still missing, but your homework is there.": {
-            "key": "lost-0389",
-            "en": "Some pages are still missing, but your homework is there.",
-            "fr": "Il manque encore quelques pages, mais tes devoirs sont là.",
-            "de": "Ein paar Seiten fehlen noch, aber deine Hausaufgaben sind da."
-        },
-        "@you Good work for today. Maybe we can find the rest tomorrow.": {
-            "key": "lost-0390",
-            "en": "Good work for today. Maybe we can find the rest tomorrow.",
-            "fr": "Beau travail pour aujourd'hui. On trouvera peut-être le reste demain.",
-            "de": "Gute Arbeit für heute. Vielleicht finden wir den Rest morgen."
         },
         "You put all the pages back into the notebook. It is complete!": {
             "key": "lost-0391",
@@ -1906,12 +1036,6 @@
             "fr": "Affaire classée ! L'agence de détectives est officiellement ouverte !",
             "de": "Fall gelöst! Das Detektivbüro ist offiziell eröffnet!"
         },
-        "You both burst out laughing, earning a curious look from passing students.": {
-            "key": "lost-0314",
-            "en": "You both burst out laughing, earning a curious look from passing students.",
-            "fr": "Vous éclatez de rire tous les deux, sous le regard curieux des élèves qui passent.",
-            "de": "Ihr beide brecht in Lachen aus, und vorbeigehende Schüler schauen euch neugierig an."
-        },
         "You hurry to class with Anna at your side.": {
             "key": "lost-0393",
             "en": "You hurry to class with Anna at your side.",
@@ -1929,6 +1053,594 @@
             "en": "But you cannot help wondering what the next mystery will be.",
             "fr": "Mais tu ne peux pas t'empêcher de te demander quel sera le prochain mystère.",
             "de": "Aber du fragst dich schon, was wohl das nächste Rätsel sein wird."
+        },
+        "You arrive at school with your backpack on your shoulder.": {
+            "key": "lost-0395",
+            "en": "You arrive at school with your backpack on your shoulder.",
+            "fr": "Tu arrives à l'école, ton sac à dos sur l'épaule.",
+            "de": "Du kommst in der Schule an, den Rucksack auf der Schulter."
+        },
+        "Your red notebook with a banana sticker is gone!": {
+            "key": "lost-0396",
+            "en": "Your red notebook with a banana sticker is gone!",
+            "fr": "Ton cahier rouge avec un autocollant banane a disparu !",
+            "de": "Dein roter Block mit einem Bananen-Aufkleber ist weg!"
+        },
+        "@anna Whoa! You look like you saw a ghost.": {
+            "key": "lost-0397",
+            "en": "Whoa! You look like you saw a ghost.",
+            "fr": "Waouh ! Tu as l'air d'avoir vu un fantôme.",
+            "de": "Wow! Du siehst aus, als hättest du ein Gespenst gesehen."
+        },
+        "@you My notebook is gone. All my homework is in there!": {
+            "key": "lost-0398",
+            "en": "My notebook is gone. All my homework is in there!",
+            "fr": "Mon cahier a disparu. Tous mes devoirs sont dedans !",
+            "de": "Mein Block ist weg. Alle meine Hausaufgaben sind darin!"
+        },
+        "Anna raises one eyebrow.": {
+            "key": "lost-0399",
+            "en": "Anna raises one eyebrow.",
+            "fr": "Anna lève un sourcil.",
+            "de": "Anna hebt eine Augenbraue."
+        },
+        "She walks in a small circle.": {
+            "key": "lost-0400",
+            "en": "She walks in a small circle.",
+            "fr": "Elle marche en petit cercle.",
+            "de": "Sie läuft in einem kleinen Kreis."
+        },
+        "You are nervous, but you smile. Anna always makes you laugh.": {
+            "key": "lost-0401",
+            "en": "You are nervous, but you smile. Anna always makes you laugh.",
+            "fr": "Tu es nerveux, mais tu souris. Anna te fait toujours rire.",
+            "de": "Du bist nervös, aber du lächelst. Anna bringt dich immer zum Lachen."
+        },
+        "You look around the classroom. The teacher has not arrived yet.": {
+            "key": "lost-0402",
+            "en": "You look around the classroom. The teacher has not arrived yet.",
+            "fr": "Tu regardes autour de toi dans la classe. Le professeur n'est pas encore arrivé.",
+            "de": "Du schaust dich im Klassenzimmer um. Der Lehrer ist noch nicht da."
+        },
+        "Students are talking, throwing paper planes, and eating snacks.": {
+            "key": "lost-0403",
+            "en": "Students are talking, throwing paper planes, and eating snacks.",
+            "fr": "Les élèves parlent, lancent des avions en papier et mangent des snacks.",
+            "de": "Die Schüler reden, werfen Papierflieger und essen Snacks."
+        },
+        "Check the lost-and-found box.": {
+            "key": "lost-0404",
+            "en": "Check the lost-and-found box.",
+            "fr": "Regarder dans la boîte des objets trouvés.",
+            "de": "Im Fundkarton nachsehen."
+        },
+        "You pull the teacher's desk drawer.": {
+            "key": "lost-0405",
+            "en": "You pull the teacher's desk drawer.",
+            "fr": "Tu tires le tiroir du bureau du professeur.",
+            "de": "Du ziehst die Schublade am Lehrerpult auf."
+        },
+        "It opens with a squeak. Papers, chalk, and... a notebook!": {
+            "key": "lost-0406",
+            "en": "It opens with a squeak. Papers, chalk, and... a notebook!",
+            "fr": "Il s'ouvre en grinçant. Des papiers, de la craie et... un cahier !",
+            "de": "Sie geht mit einem Quietschen auf. Papiere, Kreide und... ein Block!"
+        },
+        "Your heart jumps. But it is orange, not red.": {
+            "key": "lost-0407",
+            "en": "Your heart jumps. But it is orange, not red.",
+            "fr": "Ton cœur fait un bond. Mais il est orange, pas rouge.",
+            "de": "Dein Herz macht einen Sprung. Aber er ist orange, nicht rot."
+        },
+        "You put the orange notebook back. At least you tried.": {
+            "key": "lost-0408",
+            "en": "You put the orange notebook back. At least you tried.",
+            "fr": "Tu remets le cahier orange à sa place. Au moins, tu as essayé.",
+            "de": "Du legst den orangen Block zurück. Wenigstens hast du es versucht."
+        },
+        "You dig through scarves, socks, a broken calculator, and an old lunchbox.": {
+            "key": "lost-0409",
+            "en": "You dig through scarves, socks, a broken calculator, and an old lunchbox.",
+            "fr": "Tu fouilles dans des écharpes, des chaussettes, une calculatrice cassée et une vieille boîte à goûter.",
+            "de": "Du wühlst in Schals, Socken, einem kaputten Taschenrechner und einer alten Brotdose."
+        },
+        "At the bottom, you find a page with your handwriting!": {
+            "key": "lost-0410",
+            "en": "At the bottom, you find a page with your handwriting!",
+            "fr": "Au fond, tu trouves une page avec ton écriture !",
+            "de": "Ganz unten findest du eine Seite mit deiner Handschrift!"
+        },
+        "You lean toward a classmate who is drawing in his notebook.": {
+            "key": "lost-0411",
+            "en": "You lean toward a classmate who is drawing in his notebook.",
+            "fr": "Tu te penches vers un camarade qui dessine dans son cahier.",
+            "de": "Du beugst dich zu einem Mitschüler, der in seinen Block zeichnet."
+        },
+        "You open it. Inside are silly banana drawings, some with sunglasses, others with mustaches.": {
+            "key": "lost-0412",
+            "en": "You open it. Inside are silly banana drawings, some with sunglasses, others with mustaches.",
+            "fr": "Tu l'ouvres. Il y a des dessins de bananes amusants, certains avec des lunettes de soleil, d'autres avec des moustaches.",
+            "de": "Du öffnest ihn. Darin sind alberne Bananenzeichnungen, manche mit Sonnenbrillen, andere mit Schnurrbärten."
+        },
+        "Anna laughs so hard she nearly falls over.": {
+            "key": "lost-0413",
+            "en": "Anna laughs so hard she nearly falls over.",
+            "fr": "Anna rit si fort qu'elle tombe presque.",
+            "de": "Anna lacht so sehr, dass sie fast umfällt."
+        },
+        "You explain about your missing notebook.": {
+            "key": "lost-0414",
+            "en": "You explain about your missing notebook.",
+            "fr": "Tu expliques la disparition de ton cahier.",
+            "de": "Du erklärst, dass dein Block verschwunden ist."
+        },
+        "The librarian leans closer.": {
+            "key": "lost-0415",
+            "en": "The librarian leans closer.",
+            "fr": "La bibliothécaire se penche plus près.",
+            "de": "Die Bibliothekarin beugt sich näher."
+        },
+        "She opens a drawer and gives you a loose page.": {
+            "key": "lost-0416",
+            "en": "She opens a drawer and gives you a loose page.",
+            "fr": "Elle ouvre un tiroir et te donne une feuille détachée.",
+            "de": "Sie öffnet eine Schublade und gibt dir ein loses Blatt."
+        },
+        "Anna gasps.": {
+            "key": "lost-0417",
+            "en": "Anna gasps.",
+            "fr": "Anna sursaute.",
+            "de": "Anna keucht auf."
+        },
+        "@librarian He is always putting papers on the notice boards.": {
+            "key": "lost-0418",
+            "en": "He is always putting papers on the notice boards.",
+            "fr": "Il met toujours des papiers sur les panneaux d'affichage.",
+            "de": "Er hängt immer Zettel an die Pinnwände."
+        },
+        "The shelves are tall, and the books are packed tightly together.": {
+            "key": "lost-0419",
+            "en": "The shelves are tall, and the books are packed tightly together.",
+            "fr": "Les étagères sont hautes, et les livres sont serrés les uns contre les autres.",
+            "de": "Die Regale sind hoch, und die Bücher stehen dicht gedrängt."
+        },
+        "As you search, a heavy dictionary falls to the floor.": {
+            "key": "lost-0420",
+            "en": "As you search, a heavy dictionary falls to the floor.",
+            "fr": "Pendant que tu cherches, un gros dictionnaire tombe par terre.",
+            "de": "Beim Suchen fällt ein schweres Wörterbuch auf den Boden."
+        },
+        "Something flutters out. It is a page with your handwriting!": {
+            "key": "lost-0421",
+            "en": "Something flutters out. It is a page with your handwriting!",
+            "fr": "Quelque chose s'envole. C'est une page avec ton écriture !",
+            "de": "Etwas flattert heraus. Es ist eine Seite mit deiner Handschrift!"
+        },
+        "You walk deeper between the shelves. It is very quiet.": {
+            "key": "lost-0422",
+            "en": "You walk deeper between the shelves. It is very quiet.",
+            "fr": "Tu avances plus loin entre les étagères. C'est très calme.",
+            "de": "Du gehst tiefer zwischen die Regale. Es ist sehr still."
+        },
+        "On one shelf there is a big book: \"The World of Fruit Stickers\".": {
+            "key": "lost-0423",
+            "en": "On one shelf there is a big book: \"The World of Fruit Stickers\".",
+            "fr": "Sur une étagère, il y a un gros livre : « Le monde des autocollants de fruits ».",
+            "de": "Auf einem Regal liegt ein dickes Buch: „Die Welt der Obstaufkleber“."
+        },
+        "The reading tables are covered with notebooks, pens, and homework.": {
+            "key": "lost-0424",
+            "en": "The reading tables are covered with notebooks, pens, and homework.",
+            "fr": "Les tables de lecture sont couvertes de cahiers, de stylos et de devoirs.",
+            "de": "Die Lesetische sind voller Hefte, Stifte und Hausaufgaben."
+        },
+        "You look under a chair and find a page from your notebook.": {
+            "key": "lost-0425",
+            "en": "You look under a chair and find a page from your notebook.",
+            "fr": "Tu regardes sous une chaise et tu trouves une page de ton cahier.",
+            "de": "Du schaust unter einen Stuhl und findest eine Seite aus deinem Block."
+        },
+        "In the far corner, a classmate pretends to read, but he watches everyone.": {
+            "key": "lost-0426",
+            "en": "In the far corner, a classmate pretends to read, but he watches everyone.",
+            "fr": "Dans le coin du fond, un camarade fait semblant de lire, mais il regarde tout le monde.",
+            "de": "In der hinteren Ecke tut ein Mitschüler so, als würde er lesen, aber er beobachtet alle."
+        },
+        "You look around. A notebook could be hiding anywhere.": {
+            "key": "lost-0427",
+            "en": "You look around. A notebook could be hiding anywhere.",
+            "fr": "Tu regardes autour de toi. Un cahier pourrait être caché n'importe où.",
+            "de": "Du schaust dich um. Ein Block könnte überall versteckt sein."
+        },
+        "Listen to the students by the wall.": {
+            "key": "lost-0428",
+            "en": "Listen to the students by the wall.",
+            "fr": "Écouter les élèves près du mur.",
+            "de": "Den Schülern an der Wand zuhören."
+        },
+        "Suddenly, orange juice spills across the floor!": {
+            "key": "lost-0429",
+            "en": "Suddenly, orange juice spills across the floor!",
+            "fr": "Soudain, du jus d'orange se répand sur le sol !",
+            "de": "Plötzlich verschüttet jemand Orangensaft auf dem Boden!"
+        },
+        "A student bumps into you, his tray shaking.": {
+            "key": "lost-0430",
+            "en": "A student bumps into you, his tray shaking.",
+            "fr": "Un élève te bouscule, son plateau tremblant.",
+            "de": "Ein Schüler stößt dich an, sein Tablett wackelt."
+        },
+        "Anna helps you up.": {
+            "key": "lost-0431",
+            "en": "Anna helps you up.",
+            "fr": "Anna t'aide à te relever.",
+            "de": "Anna hilft dir hoch."
+        },
+        "You peel it off. It is a juice-stained page from your notebook.": {
+            "key": "lost-0432",
+            "en": "You peel it off. It is a juice-stained page from your notebook.",
+            "fr": "Tu l'enlèves. C'est une page de ton cahier tachée de jus.",
+            "de": "Du ziehst es ab. Es ist eine Seite aus deinem Block, mit Saftflecken."
+        },
+        "@anna Gross, but useful! Evidence found!": {
+            "key": "lost-0433",
+            "en": "Gross, but useful! Evidence found!",
+            "fr": "Beurk, mais utile ! Preuve trouvée !",
+            "de": "Eklig, aber nützlich! Beweis gefunden!"
+        },
+        "He hands you a notebook. You open it. It is full of banana superheroes!": {
+            "key": "lost-0434",
+            "en": "He hands you a notebook. You open it. It is full of banana superheroes!",
+            "fr": "Il te tend un cahier. Tu l'ouvres. Il est plein de super-héros bananes !",
+            "de": "Er reicht dir einen Block. Du öffnest ihn. Er ist voller Bananen-Superhelden!"
+        },
+        "@anna Banana superheroes? This school really loves bananas!": {
+            "key": "lost-0435",
+            "en": "Banana superheroes? This school really loves bananas!",
+            "fr": "Des super-héros bananes ? Cette école adore vraiment les bananes !",
+            "de": "Bananen-Superhelden? Diese Schule liebt wirklich Bananen!"
+        },
+        "Anna looks at you.": {
+            "key": "lost-0436",
+            "en": "Anna looks at you.",
+            "fr": "Anna te regarde.",
+            "de": "Anna sieht dich an."
+        },
+        "A cook stirs a big pot of soup.": {
+            "key": "lost-0437",
+            "en": "A cook stirs a big pot of soup.",
+            "fr": "Un cuisinier remue une grande casserole de soupe.",
+            "de": "Ein Koch rührt in einem großen Topf Suppe."
+        },
+        "He points to a corner, where a page lies under a box.": {
+            "key": "lost-0438",
+            "en": "He points to a corner, where a page lies under a box.",
+            "fr": "Il montre un coin, où une page est coincée sous une boîte.",
+            "de": "Er zeigt auf eine Ecke, wo eine Seite unter einer Kiste liegt."
+        },
+        "You grab it.": {
+            "key": "lost-0439",
+            "en": "You grab it.",
+            "fr": "Tu la prends vite.",
+            "de": "Du schnappst sie dir."
+        },
+        "Anna leans close.": {
+            "key": "lost-0440",
+            "en": "Anna leans close.",
+            "fr": "Anna se penche vers toi.",
+            "de": "Anna beugt sich nah zu dir."
+        },
+        "@anna Then it is clear. The janitor is our Banana Sticker Thief!": {
+            "key": "lost-0441",
+            "en": "Then it is clear. The janitor is our Banana Sticker Thief!",
+            "fr": "Alors c'est clair. Le concierge est notre voleur d'autocollants bananes !",
+            "de": "Dann ist es klar. Der Hausmeister ist unser Bananen-Aufkleber-Dieb!"
+        },
+        "You stop at the notice board in the cafeteria.": {
+            "key": "lost-0442",
+            "en": "You stop at the notice board in the cafeteria.",
+            "fr": "Tu t'arrêtes devant le panneau d'affichage de la cantine.",
+            "de": "Du bleibst an der Pinnwand in der Mensa stehen."
+        },
+        "You lift a flyer. Behind it is another page from your notebook.": {
+            "key": "lost-0443",
+            "en": "You lift a flyer. Behind it is another page from your notebook.",
+            "fr": "Tu soulèves un prospectus. Derrière, il y a une autre page de ton cahier.",
+            "de": "Du hebst einen Zettel hoch. Dahinter ist noch eine Seite aus deinem Block."
+        },
+        "It has a note on it: \"Found in the cafeteria. The janitor.\"": {
+            "key": "lost-0444",
+            "en": "It has a note on it: \"Found in the cafeteria. The janitor.\"",
+            "fr": "Il y a une note dessus : « Trouvé à la cantine. Le concierge. »",
+            "de": "Darauf steht eine Notiz: „In der Mensa gefunden. Der Hausmeister.“"
+        },
+        "The hallway is loud. Lockers close, shoes squeak, and students hurry past.": {
+            "key": "lost-0445",
+            "en": "The hallway is loud. Lockers close, shoes squeak, and students hurry past.",
+            "fr": "Le couloir est bruyant. Les casiers claquent, les chaussures crissent et les élèves se pressent.",
+            "de": "Der Flur ist laut. Spinde klappern, Schuhe quietschen, und Schüler eilen vorbei."
+        },
+        "As you walk down the hall, a teacher stops you.": {
+            "key": "lost-0446",
+            "en": "As you walk down the hall, a teacher stops you.",
+            "fr": "Tandis que tu marches dans le couloir, un professeur t'arrête.",
+            "de": "Als du den Flur entlanggehst, hält dich ein Lehrer auf."
+        },
+        "@teacher The janitor gave me this page this morning. Maybe it is yours.": {
+            "key": "lost-0447",
+            "en": "The janitor gave me this page this morning. Maybe it is yours.",
+            "fr": "Le concierge m'a donné cette page ce matin. C'est peut-être la tienne.",
+            "de": "Der Hausmeister hat mir heute Morgen diese Seite gegeben. Vielleicht gehört sie dir."
+        },
+        "He hands you a page.": {
+            "key": "lost-0448",
+            "en": "He hands you a page.",
+            "fr": "Il te tend une page.",
+            "de": "Er gibt dir eine Seite."
+        },
+        "Posters for the school play move in the breeze.": {
+            "key": "lost-0449",
+            "en": "Posters for the school play move in the breeze.",
+            "fr": "Des affiches pour la pièce de l'école bougent dans le vent.",
+            "de": "Plakate für das Schultheater bewegen sich im Wind."
+        },
+        "It has a note on it: \"Found in the hallway. The janitor.\"": {
+            "key": "lost-0450",
+            "en": "It has a note on it: \"Found in the hallway. The janitor.\"",
+            "fr": "Il y a une note dessus : « Trouvé dans le couloir. Le concierge. »",
+            "de": "Darauf steht: „Im Flur gefunden. Der Hausmeister.“"
+        },
+        "@anna The janitor again!": {
+            "key": "lost-0451",
+            "en": "The janitor again!",
+            "fr": "Encore le concierge !",
+            "de": "Schon wieder der Hausmeister!"
+        },
+        "The room smells like soap. The wall is covered with fruit stickers.": {
+            "key": "lost-0452",
+            "en": "The room smells like soap. The wall is covered with fruit stickers.",
+            "fr": "La pièce sent le savon. Le mur est couvert d'autocollants de fruits.",
+            "de": "Der Raum riecht nach Seife. Die Wand ist voller Obstaufkleber."
+        },
+        "Your red notebook is on the desk. Its banana sticker shines under a light.": {
+            "key": "lost-0453",
+            "en": "Your red notebook is on the desk. Its banana sticker shines under a light.",
+            "fr": "Ton cahier rouge est sur le bureau. Son autocollant banane brille sous une lampe.",
+            "de": "Dein roter Block liegt auf dem Schreibtisch. Der Bananen-Aufkleber glänzt unter einer Lampe."
+        },
+        "The janitor sees you.": {
+            "key": "lost-0454",
+            "en": "The janitor sees you.",
+            "fr": "Le concierge te voit.",
+            "de": "Der Hausmeister sieht dich."
+        },
+        "Anna points at the notebook.": {
+            "key": "lost-0455",
+            "en": "Anna points at the notebook.",
+            "fr": "Anna montre le cahier du doigt.",
+            "de": "Anna zeigt auf den Block."
+        },
+        "The janitor frowns and leans back in his chair.": {
+            "key": "lost-0456",
+            "en": "The janitor frowns and leans back in his chair.",
+            "fr": "Le concierge fronce les sourcils et se renverse sur sa chaise.",
+            "de": "Der Hausmeister runzelt die Stirn und lehnt sich in seinem Stuhl zurück."
+        },
+        "You cross your arms.": {
+            "key": "lost-0457",
+            "en": "You cross your arms.",
+            "fr": "Tu croises les bras.",
+            "de": "Du verschränkst die Arme."
+        },
+        "@janitor Took it? No. It was falling apart. Pages were dropping everywhere.": {
+            "key": "lost-0458",
+            "en": "Took it? No. It was falling apart. Pages were dropping everywhere.",
+            "fr": "Pris ? Non. Il tombait en morceaux. Des pages tombaient partout.",
+            "de": "Genommen? Nein. Er ist auseinandergefallen. Überall sind Seiten rausgefallen."
+        },
+        "@janitor They are part of my collection. I like things simple, bright, and cheerful.": {
+            "key": "lost-0459",
+            "en": "They are part of my collection. I like things simple, bright, and cheerful.",
+            "fr": "Ce sont des pièces de ma collection. J'aime les choses simples, lumineuses et joyeuses.",
+            "de": "Das gehört zu meiner Sammlung. Ich mag Dinge, die einfach, hell und fröhlich sind."
+        },
+        "@janitor They help me when my work is hard.": {
+            "key": "lost-0460",
+            "en": "They help me when my work is hard.",
+            "fr": "Elles m'aident quand mon travail est difficile.",
+            "de": "Sie helfen mir, wenn meine Arbeit schwer ist."
+        },
+        "@you Please, sir. That notebook belongs to me. Could we have it back?": {
+            "key": "lost-0461",
+            "en": "Please, sir. That notebook belongs to me. Could we have it back?",
+            "fr": "S'il vous plaît, monsieur. Ce cahier est à moi. Pourrions-nous le récupérer ?",
+            "de": "Bitte, Herr Hausmeister. Der Block gehört mir. Dürfen wir ihn zurückhaben?"
+        },
+        "The janitor taps the cover.": {
+            "key": "lost-0462",
+            "en": "The janitor taps the cover.",
+            "fr": "Le concierge tapote la couverture.",
+            "de": "Der Hausmeister tippt auf den Umschlag."
+        },
+        "@janitor It has been lying around the school all day. I just wanted to keep it safe.": {
+            "key": "lost-0463",
+            "en": "It has been lying around the school all day. I just wanted to keep it safe.",
+            "fr": "Il traînait dans l'école toute la journée. Je voulais juste le garder en sécurité.",
+            "de": "Er lag den ganzen Tag in der Schule herum. Ich wollte ihn nur in Sicherheit bringen."
+        },
+        "Anna nods.": {
+            "key": "lost-0464",
+            "en": "Anna nods.",
+            "fr": "Anna hoche la tête.",
+            "de": "Anna nickt."
+        },
+        "You take a shiny pen out of your pocket.": {
+            "key": "lost-0465",
+            "en": "You take a shiny pen out of your pocket.",
+            "fr": "Tu sors un stylo brillant de ta poche.",
+            "de": "Du holst einen glänzenden Stift aus deiner Tasche."
+        },
+        "The janitor chuckles.": {
+            "key": "lost-0466",
+            "en": "The janitor chuckles.",
+            "fr": "Le concierge rit doucement.",
+            "de": "Der Hausmeister kichert."
+        },
+        "@janitor Kids these days... always trading things.": {
+            "key": "lost-0467",
+            "en": "Kids these days... always trading things.",
+            "fr": "Les enfants d'aujourd'hui... toujours à faire des échanges.",
+            "de": "Die Kinder heutzutage... tauschen immer alles."
+        },
+        "@anna One pen for one notebook. Good deal, detective!": {
+            "key": "lost-0468",
+            "en": "One pen for one notebook. Good deal, detective!",
+            "fr": "Un stylo pour un cahier. Bonne affaire, détective !",
+            "de": "Ein Stift für einen Block. Guter Tausch, Detektiv!"
+        },
+        "The janitor rubs his forehead and sits down.": {
+            "key": "lost-0469",
+            "en": "The janitor rubs his forehead and sits down.",
+            "fr": "Le concierge se frotte le front et se rassoit.",
+            "de": "Der Hausmeister reibt sich die Stirn und setzt sich wieder."
+        },
+        "@janitor I found it this morning. I wanted to read it a little.": {
+            "key": "lost-0470",
+            "en": "I found it this morning. I wanted to read it a little.",
+            "fr": "Je l'ai trouvé ce matin. Je voulais le lire un peu.",
+            "de": "Ich habe ihn heute Morgen gefunden. Ich wollte ein bisschen darin lesen."
+        },
+        "@janitor I do not have time for classes. But reading helps.": {
+            "key": "lost-0471",
+            "en": "I do not have time for classes. But reading helps.",
+            "fr": "Je n'ai pas le temps de suivre des cours. Mais lire aide.",
+            "de": "Ich habe keine Zeit für Kurse. Aber Lesen hilft."
+        },
+        "Anna tilts her head. She looks softer now.": {
+            "key": "lost-0472",
+            "en": "Anna tilts her head. She looks softer now.",
+            "fr": "Anna penche la tête. Elle a l'air plus douce maintenant.",
+            "de": "Anna legt den Kopf schief. Jetzt wirkt sie sanfter."
+        },
+        "@anna So you are like a secret student?": {
+            "key": "lost-0473",
+            "en": "So you are like a secret student?",
+            "fr": "Alors tu es un peu un élève secret ?",
+            "de": "Du bist also so etwas wie ein geheimer Schüler?"
+        },
+        "@janitor Maybe. But I should not have kept it.": {
+            "key": "lost-0474",
+            "en": "Maybe. But I should not have kept it.",
+            "fr": "Peut-être. Mais je n'aurais pas dû le garder.",
+            "de": "Vielleicht. Aber ich hätte ihn nicht behalten sollen."
+        },
+        "You look at Anna, then at him.": {
+            "key": "lost-0475",
+            "en": "You look at Anna, then at him.",
+            "fr": "Tu regardes Anna, puis lui.",
+            "de": "Du schaust Anna an, dann ihn."
+        },
+        "The janitor pushes a page toward you.": {
+            "key": "lost-0476",
+            "en": "The janitor pushes a page toward you.",
+            "fr": "Le concierge pousse une page vers toi.",
+            "de": "Der Hausmeister schiebt dir eine Seite hin."
+        },
+        "@janitor Take it. It is the last page I have. Others are still out there.": {
+            "key": "lost-0477",
+            "en": "Take it. It is the last page I have. Others are still out there.",
+            "fr": "Prends-la. C'est la dernière page que j'ai. D'autres sont encore dehors.",
+            "de": "Nimm sie. Es ist die letzte Seite, die ich habe. Die anderen sind noch draußen."
+        },
+        "Anna grins.": {
+            "key": "lost-0478",
+            "en": "Anna grins.",
+            "fr": "Anna sourit largement.",
+            "de": "Anna grinst."
+        },
+        "@anna One more page! Time to count the evidence.": {
+            "key": "lost-0479",
+            "en": "One more page! Time to count the evidence.",
+            "fr": "Encore une page ! Il est temps de compter les preuves.",
+            "de": "Noch eine Seite! Zeit, die Beweise zu zählen."
+        },
+        "On the way back from the janitor's room, Anna pulls your sleeve.": {
+            "key": "lost-0480",
+            "en": "On the way back from the janitor's room, Anna pulls your sleeve.",
+            "fr": "En revenant de la salle du concierge, Anna te tire la manche.",
+            "de": "Auf dem Rückweg aus dem Raum des Hausmeisters zieht Anna dich am Ärmel."
+        },
+        "@anna Wait, detective! What if the trail continues outside?": {
+            "key": "lost-0481",
+            "en": "Wait, detective! What if the trail continues outside?",
+            "fr": "Attends, détective ! Et si la piste continuait dehors ?",
+            "de": "Warte, Detektiv! Was, wenn die Spur draußen weitergeht?"
+        },
+        "You hesitate, but curiosity wins. You go outside.": {
+            "key": "lost-0482",
+            "en": "You hesitate, but curiosity wins. You go outside.",
+            "fr": "Tu hésites, mais la curiosité gagne. Tu sors dans la cour.",
+            "de": "Du zögerst, aber die Neugier gewinnt. Du gehst nach draußen."
+        },
+        "The fresh air smells of grass. A soccer ball rolls past.": {
+            "key": "lost-0483",
+            "en": "The fresh air smells of grass. A soccer ball rolls past.",
+            "fr": "L'air frais sent l'herbe. Un ballon de foot roule à côté de toi.",
+            "de": "Die frische Luft riecht nach Gras. Ein Fußball rollt vorbei."
+        },
+        "Near the fence, something moves in the wind.": {
+            "key": "lost-0484",
+            "en": "Near the fence, something moves in the wind.",
+            "fr": "Près de la clôture, quelque chose bouge dans le vent.",
+            "de": "Am Zaun bewegt sich etwas im Wind."
+        },
+        "You pull a page off the fence. The wind carried it all the way out here!": {
+            "key": "lost-0485",
+            "en": "You pull a page off the fence. The wind carried it all the way out here!",
+            "fr": "Tu décroches une page de la clôture. Le vent l'a emportée jusqu'ici !",
+            "de": "Du ziehst eine Seite vom Zaun. Der Wind hat sie bis hierher getragen!"
+        },
+        "@anna The last clue!": {
+            "key": "lost-0486",
+            "en": "The last clue!",
+            "fr": "Le dernier indice !",
+            "de": "Der letzte Hinweis!"
+        },
+        "The bell rings. You and Anna go back inside.": {
+            "key": "lost-0487",
+            "en": "The bell rings. You and Anna go back inside.",
+            "fr": "La cloche sonne. Toi et Anna retournez à l'intérieur.",
+            "de": "Es klingelt. Du und Anna geht zurück ins Gebäude."
+        },
+        "You finally have your notebook. The bell rings.": {
+            "key": "lost-0488",
+            "en": "You finally have your notebook. The bell rings.",
+            "fr": "Tu as enfin ton cahier. La cloche sonne.",
+            "de": "Endlich hast du deinen Block zurück. Es klingelt."
+        },
+        "@anna Oh no! At least we are on time for class.": {
+            "key": "lost-0489",
+            "en": "Oh no! At least we are on time for class.",
+            "fr": "Oh non ! Au moins, on est à l'heure pour le cours.",
+            "de": "Oh nein! Wenigstens sind wir pünktlich zum Unterricht."
+        },
+        "Some pages are still missing, but your homework is there.": {
+            "key": "lost-0490",
+            "en": "Some pages are still missing, but your homework is there.",
+            "fr": "Il manque encore des pages, mais tes devoirs sont là.",
+            "de": "Es fehlen noch einige Seiten, aber deine Hausaufgaben sind da."
+        },
+        "@you Good work today. Maybe we can find the rest tomorrow.": {
+            "key": "lost-0491",
+            "en": "Good work today. Maybe we can find the rest tomorrow.",
+            "fr": "Bon travail aujourd'hui. On retrouvera peut-être le reste demain.",
+            "de": "Gute Arbeit heute. Vielleicht finden wir den Rest morgen."
+        },
+        "You both laugh. Some students look at you.": {
+            "key": "lost-0492",
+            "en": "You both laugh. Some students look at you.",
+            "fr": "Vous riez tous les deux. Quelques élèves vous regardent.",
+            "de": "Ihr lacht beide. Einige Schüler sehen euch an."
         }
     },
     "title": {
