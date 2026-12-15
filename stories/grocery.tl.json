@@ -1097,7 +1097,7 @@
             "ar": "لقد دخلت المخبز.",
             "it": "Entri nella panetteria."
         },
-        "Sorry, this is a bakery, we don't sell apples.": {
+        "@baker Sorry, this is a bakery, we don't sell apples.": {
             "en": "Sorry, this is a bakery, we don't sell apples.",
             "key": "sorrythisi-857b",
             "fr": "Désolé, c'est une boulangerie, nous ne vendons pas de pommes.",
