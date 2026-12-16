@@ -890,8 +890,14 @@ dialog.explain-modal::backdrop {
 .promo {
     display: flex;
     align-items: center;
-    gap: 10px;
-    padding: 8px 14px;
+    gap: 16px;
+    padding: 12px;
+
+    @media (max-width: 560px) {
+        flex-direction: column;
+        gap: 10px;
+    }
+
     border: 1px solid var(--border-color);
     border-radius: 12px;
     background-color: var(--box-bg-color);
@@ -906,9 +912,13 @@ dialog.explain-modal::backdrop {
 
     .promo-image {
         flex-shrink: 0;
-        width: 140px;
+        width: 260px;
         height: auto;
         border-radius: 8px;
+
+        @media (max-width: 560px) {
+            width: 100%;
+        }
     }
 
     .promo-label {
